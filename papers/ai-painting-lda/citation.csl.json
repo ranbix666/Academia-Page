@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ai-painting-lda",
+    "type": "paper-conference",
+    "title": "Exploring the Implementation of NLP Topic Modeling for Understanding the Dynamics of Informal Learning in an AI Painting Community",
+    "author": [
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "16th International Conference on Educational Data Mining (EDM 2023), Posters",
+    "URL": "https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html"
+  }
+]

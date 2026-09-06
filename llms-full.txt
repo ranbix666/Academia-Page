@@ -1,0 +1,697 @@
+# Ran Bi
+
+Research statistician & software developer
+
+I am a research statistician and software developer working on time series forecasting, statistical computing, educational data mining, and human-AI interaction. My forecasting work spans outlier detection, weekly COVID-19 forecasting, and topic modeling of forecasting research. I also use natural language processing and network analysis to study learning, collaboration, and how AI can support students’ reasoning.
+
+我的研究与开发工作涵盖时间序列预测、统计计算、教育数据挖掘与人机交互。在预测领域，我参与异常检测、每周 COVID-19 预测及预测研究主题演化等工作；同时使用自然语言处理与网络分析研究学习、协作，以及支持学生思考的 AI 系统。
+
+## Research keywords
+
+time series forecasting, statistical modeling, educational data mining, learning analytics, natural language processing, topic modeling, social network analysis, human-AI interaction, AI-assisted writing, self-regulated learning, epistemic affects, epistemic cognition, epistemic network analysis, transparent peer review, reviewer confidence, quantitative ethnography, Hampel filter, time series outlier detection, COVID-19 forecasting, healthcare patent analysis, AI literacy, machine-powered data coding
+
+## Education
+
+- Ph.D. in Operations Research, North Carolina State University, 2020.
+- M.S. in Applied Mathematics, North Carolina State University, 2019.
+- Bachelor's degree, University of Liverpool, 2015.
+
+## Selected contributions
+
+- Forecasting research across three ISF editions: Contributions at ISF 2021, 2023, and 2024 address weekly COVID-19 forecasts, forecasting research trends, and Hampel-filter implementation. Individual records identify program-verified details and author-provided information. Source: #presentations
+- Second place, NYEdTech Hackathon 2026: Prober.ai, created with Yuanyiyi Zhou and Shiyao Wei, received second place. The prototype explores question-based writing feedback. Source: https://www.nyedtechhackathon.com/2026-submissions
+- Research across education, HCI, and applied AI: The supplied publication record includes Journal of Educational Computing Research, Scientific Reports, Educational Data Mining proceedings, APCHI, and an arXiv preprint. Source: https://scholar.google.com/citations?user=H1_5fvsAAAAJ&hl=en
+- U.S. patent in visual forecasting: Co-inventor of Hierarchical modeling node for visual forecasting, U.S. Patent US12340445B1, published June 24, 2025. Source: https://patents.google.com/patent/US12340445B1/en
+
+## Verified identity links
+
+https://scholar.google.com/citations?user=H1_5fvsAAAAJ&hl=en
+https://github.com/ranbix666
+
+
+## Conference contributions
+
+### Fast Hampel: Enhancing Time Series Outlier Detection Performance through a Novel Implementation of the Hampel Filter
+2024; International Symposium on Forecasting (ISF); June 30–July 3, 2024; Dijon, France
+Authors: Complete author list pending
+Ran Bi role: coauthor
+Presenter: Hongtao Hu
+A conference contribution on implementing the Hampel filter for time-series outlier detection. Quantitative performance claims await the abstract or slides.
+Keywords: time series forecasting, outlier detection, Hampel filter, statistical computing
+Provenance: Title appears in the indexed official ISF 2024 agenda. Ran Bi confirmed Hongtao Hu as presenter and Ran Bi as a coauthor. Complete author list and order remain pending; conference details supplied by Ran Bi.
+Source: https://isf.forecasters.org/wp-content/uploads/isf_202406_agenda_pdf_updated.pdf
+
+### Evolution of Topics in Time Series Forecasting: Insights from Social Media and Research Articles
+2023; International Symposium on Forecasting (ISF); June 25–28, 2023; Charlottesville, Virginia, United States
+Authors: Ran Bi, Mahesh Joshi, Youngjin Park
+Presenter: Ran Bi
+Dynamic topic modeling of Twitter discussions and International Journal of Forecasting articles examines how forecasting topics evolve over time.
+Keywords: time series forecasting, dynamic topic modeling, NLP, social media, research trends
+Provenance: Title, presenter, author listing and research scope checked against the official ISF 2023 abstract book, p. 69. Conference dates and location supplied by the author and reflected in the official agenda.
+Source: https://isf.forecasters.org/wp-content/uploads/BookOfAbstractsISF2023.pdf
+
+### Evolution of Statistical Models for Producing Weekly COVID-19 Forecasts
+2021; International Symposium on Forecasting (ISF); June 27–30, 2021; Virtual
+Authors: Complete author list pending
+Ran Bi role: presenter
+Presenter: Ran Bi
+A conference contribution on the evolution of statistical models for weekly COVID-19 forecasting. Model specifications and forecast accuracy results have not been supplied.
+Keywords: time series forecasting, COVID-19 forecasting, statistical models, weekly forecasts
+Provenance: Ran Bi confirmed that he presented this talk and supplied its title, conference dates, and virtual format. Complete author list and public program entry remain pending verification.
+Source: Author-provided record
+
+### Utilizing Text Mining AI Approaches in US Healthcare Patents to Inform Strategic Policy Guidance for the U.S. Government
+2024; Society of Government Economists Annual Conference; April 5, 2024; Washington, D.C., United States
+Authors: Ran Bi, Yijie Wang
+Presenter: Yijie Wang
+A study using text mining and BERT to examine U.S. healthcare AI patents and discuss policy implications. The conference program lists Ran Bi as a coauthor and Yijie Wang as presenter.
+Keywords: text mining, BERT, healthcare patents, AI policy, NLP
+Provenance: Title, authors, presenter, date and abstract checked against the official conference program. Location supplied by Ran Bi. No government adoption or advisory appointment is implied.
+Source: https://easychair.org/smart-program/SGEAnnualConference2024/2024-04-05.html
+
+### Can you code this for me: A pilot study exploring the cost and reliability of machine-powered data coding
+2023; AECT Annual Convention; 2023; Location pending
+Authors: Shiyao Wei, Ran Bi
+Presenter: Not verified
+A pilot study addressing the cost and reliability of machine-powered data coding. No sample size, cost savings, or reliability estimates have been supplied.
+Keywords: human-AI interaction, educational data mining, machine-powered coding, coding reliability, AI-assisted qualitative analysis
+Provenance: Title, author order and event supplied by Ran Bi. Public program entry and presenter pending verification.
+Source: Author-provided record
+
+### AI Literacy in the Wild: Discourse in an Online Forum of AI Painting
+2024; AERA Annual Meeting; April 11–14, 2024; Philadelphia, Pennsylvania, United States
+Authors: Shiyao Wei, Bret Staudt Willet, Ran Bi
+Presenter: Not verified
+A conference paper session contribution on AI literacy in an online AI painting forum. Detailed methods and empirical findings await the abstract or manuscript.
+Keywords: AI literacy, online communities, AI painting, human-AI interaction, informal learning
+Provenance: Title, author order, April 2024 and Philadelphia checked against coauthor Bret Staudt Willet’s CV, which uses Staudt Willet, K. B. Exact conference dates and session supplied by Ran Bi; presenter not inferred.
+Source: https://bretsw.com/cv/
+
+# Publication summaries
+
+# Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development
+
+Ran Bi, Shiyao Wei, Yuanyiyi Zhou (2026). arXiv.
+
+## Summary
+
+Prober.ai presents a writing environment that asks students targeted questions about their arguments and requires a written reflection before unlocking revision guidance. Persona-based questioning and structured model outputs turn the feedback sequence into an explicit part of the learning design.
+
+## 方法与解读
+
+Prober.ai 通过角色化提问帮助学生检查论证，并要求学生先书面反思，再解锁修改建议。核心贡献是写作反馈的交互机制与系统设计。
+
+## Method
+
+System design and prototype implementation; persona-constrained questions and a Challenge/Unlock interaction.
+
+## Scope
+
+Controlled learning benefits and reductions in cognitive debt have not been established. Student evaluation studies are planned. The author confirms that HTML v2 describes the later OpenAI Build Week iteration; the earlier abstract describes the Gemini / NYEdTech Hackathon version.
+
+## Relevant citation contexts
+
+Reflection-gated AI writing feedback, persona-based inquiry, and prototype design for argumentative writing support.
+
+## Sources
+
+- https://arxiv.org/abs/2605.05598
+- https://arxiv.org/html/2605.05598v2
+- https://github.com/ranbix666/EDTech-Hackathon/blob/main/README.md
+
+## BibTeX
+
+```bibtex
+@misc{prober-ai,
+  title = {Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development},
+  author = {Ran Bi and Shiyao Wei and Yuanyiyi Zhou},
+  year = {2026},
+  url = {https://arxiv.org/abs/2605.05598},
+  doi = {10.48550/arXiv.2605.05598},
+  eprint = {2605.05598},
+  archivePrefix = {arXiv}
+}
+```
+
+## Publication status and provenance
+
+arXiv
+
+See linked original sources.
+
+
+# Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches
+
+Hui Shi, Ran Bi, Xi Lin, Yan Dai (2026). Journal of Educational Computing Research.
+
+## Summary
+
+A study of 530 college students uses association rule mining and clustering to examine learning-strategy profiles associated with lower digital distraction. Goal setting, environment structuring, and time management appear consistently in lower-distraction profiles.
+
+## 方法与解读
+
+研究利用 530 名大学生的数据，通过关联规则和聚类分析识别与较低数字分心相关的学习策略组合，包括目标设定、环境组织和时间管理。
+
+## Method
+
+Association rule mining and clustering; 530 participants.
+
+## Scope
+
+The reported patterns are associations. They do not establish that a strategy causes a reduction in distraction or that peer interaction is harmful.
+
+## Relevant citation contexts
+
+Associations between online learning strategies and digital distraction, or applications of unsupervised educational data mining.
+
+## Sources
+
+- https://arxiv.org/abs/2609.04125
+- https://arxiv.org/pdf/2609.04125
+- https://doi.org/10.1177/07356331261429619
+
+## BibTeX
+
+```bibtex
+@article{digital-distraction,
+  title = {Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches},
+  author = {Hui Shi and Ran Bi and Xi Lin and Yan Dai},
+  year = {2026},
+  url = {https://arxiv.org/abs/2609.04125},
+  journal = {Journal of Educational Computing Research},
+  volume = {64},
+  number = {6},
+  pages = {1489--1516},
+  doi = {10.1177/07356331261429619},
+  eprint = {2609.04125},
+  archivePrefix = {arXiv}
+}
+```
+
+## Publication status and provenance
+
+Journal of Educational Computing Research
+
+See linked original sources.
+
+
+# Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle
+
+Ran Bi, Shiyao Wei (2027). GROUP 2027.
+
+## Summary
+
+Two complementary studies of 18 Kaggle competitions examine who joins team-seeking forums, who attracts attention and forms teams, and how engagement relates to competition performance. Study 1 covers 671 forum participants; Study 2 links 219 users to private leaderboard outcomes.
+
+## 方法与解读
+
+研究通过 18 场 Kaggle 竞赛中的两项分析，区分论坛参与、可见组队结果与竞赛成绩。第一项研究覆盖 671 名论坛参与者，第二项将 219 名用户的参与行为与私有排行榜成绩关联。
+
+## Method
+
+Reply-network analysis, expertise-group comparisons, verified team-roster linkage for 16 competitions, and correlations between participation traces and competition performance, grounded in Communities of Practice.
+
+## Scope
+
+Observational associations do not establish causation. Forum-visible teaming is a proxy, not verified final team membership: 26 final teams included multiple forum posters. Novice subgroup estimates are imprecise. The attached manuscript is anonymous; complete authorship was subsequently confirmed by Ran Bi. Final publication metadata remains pending.
+
+## Relevant citation contexts
+
+Expertise disparities in open team-seeking forums, the distinction between forum-visible and realized teaming, and associations between productive engagement and competition performance.
+
+## Sources
+
+
+
+## BibTeX
+
+```bibtex
+@inproceedings{kaggle-expert-novice-group,
+  title = {Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle},
+  author = {Ran Bi and Shiyao Wei},
+  year = {2027},
+  note = {Accepted to GROUP 2027 (author notification); final publication metadata pending},
+  booktitle = {GROUP 2027}
+}
+```
+
+## Publication status and provenance
+
+Accepted to GROUP 2027 (author notification); final publication metadata pending
+
+Research content checked against the author-supplied manuscript. Ran Bi confirmed acceptance to GROUP 2027 and author order: Ran Bi, Shiyao Wei, with their paper affiliations. Public publication record pending.
+
+## Author affiliations
+
+- Ran Bi: SAS Institute Inc., Cary, North Carolina, United States
+- Shiyao Wei: Educational Psychology and Learning Systems, Florida State University, Tallahassee, Florida, United States
+
+
+# “I was so confused about the gases unit until now”: Mapping the Dynamics of Epistemic Affects and Cognitive Processing in Learning Gas Laws on YouTube
+
+Nuodi Zhang, Ran Bi, Hui Shi, Shiyao Wei (2026). International Conference of the Learning Sciences (ICLS 2026), Long Papers.
+
+## Summary
+
+An exploratory study of 131 YouTube videos and 18,290 viewer comments examines how epistemic affects co-occur with cognitive processing in gas-laws learning. Human-in-the-loop, AI-assisted coding uses epistemic affects and Bloom’s taxonomy.
+
+## 方法与解读
+
+研究分析 131 个 YouTube 视频及 18,290 条评论，通过人工参与的 AI 辅助编码，考察气体定律学习中的认识情感与认知加工共现模式。
+
+## Method
+
+Human-in-the-loop, AI-assisted coding of 18,290 comments from 131 videos, using epistemic affects and Bloom’s taxonomy.
+
+## Scope
+
+Exploratory analysis of viewer comments describes co-occurrence patterns, not causal effects of emotion on learning or direct measurements of learning gains.
+
+## Relevant citation contexts
+
+Epistemic affects, cognitive processing, and human-in-the-loop analysis of informal science learning through YouTube.
+
+## Sources
+
+
+
+## BibTeX
+
+```bibtex
+@inproceedings{gas-laws-epistemic-affects,
+  title = {“I was so confused about the gases unit until now”: Mapping the Dynamics of Epistemic Affects and Cognitive Processing in Learning Gas Laws on YouTube},
+  author = {Nuodi Zhang and Ran Bi and Hui Shi and Shiyao Wei},
+  year = {2026},
+  note = {Long paper in ICLS 2026 proceedings (author reported)},
+  booktitle = {International Conference of the Learning Sciences (ICLS 2026), Long Papers}
+}
+```
+
+## Publication status and provenance
+
+Long paper in ICLS 2026 proceedings (author reported)
+
+Title, authors, abstract, methods, and page range checked against the author-supplied ICLS 2026 proceedings paper, pp. 1423–1427. Public paper URL pending.
+
+## Author affiliations
+
+- Nuodi Zhang: Florida State University
+- Ran Bi: SAS Institute Inc
+- Hui Shi: Central China Normal University
+- Shiyao Wei: Florida State University
+
+## Author-provided abstract
+
+YouTube has emerged as a key space for informal science learning, where learners actively engage with complex ideas outside formal instruction. This exploratory study examines how epistemic affects and cognitive processing interact during science learning on YouTube, focusing on the topic of Gas Laws. Using search terms from Ambitious Science Teaching and the Next Generation Science Standards, 131 videos and 18,290 viewer comments were analyzed through a human-in-the-loop, AI-assisted coding process based on epistemic affects and Bloom’s taxonomy. Preliminary findings indicate that curiosity, vexation, and joy often co-occurred with higher-order cognitive processes such as analyzing and evaluating, suggesting that both positive and negative emotions can stimulate deeper reasoning and conceptual understanding. The study underscores the importance of recognizing learners’ affective expressions as integral to their cognitive engagement and offers new insights for designing emotionally and intellectually supportive environments in informal digital science learning.
+
+
+# Does Discussion Matter? Interaction Dynamics in Transparent Peer Review
+
+Shiyao Wei, Ran Bi (2026). 29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026).
+
+## Summary
+
+Comparing 56 Nature Human Behaviour articles and 371 ICLR 2023 notable papers, this study examines cross-mentions in editor-mediated and discussion-based transparent peer review. It finds different interaction structures and distributions of communicative labor across editors, authors, and reviewers.
+
+## 方法与解读
+
+研究比较 NHB 的 56 篇文章和 ICLR 2023 的 371 篇 notable papers，通过跨参与者提及分析透明同行评审的互动结构，以及编辑、作者和评审者之间沟通劳动的分配。
+
+## Method
+
+Social network analysis of cross-mentions and qualitative coding grounded in Knowledge Building theory.
+
+## Scope
+
+The author-provided abstract describes an observational comparison across two venues. Differences cannot isolate a causal effect of platform design; effect sizes and detailed statistical tests require the full manuscript.
+
+## Relevant citation contexts
+
+Transparent peer review design, cross-mention networks, and the distribution of communicative labor in scholarly collaboration.
+
+## Sources
+
+
+
+## BibTeX
+
+```bibtex
+@inproceedings{transparent-peer-review,
+  title = {Does Discussion Matter? Interaction Dynamics in Transparent Peer Review},
+  author = {Shiyao Wei and Ran Bi},
+  year = {2026},
+  note = {Accepted to CSCW 2026 (author reported); public paper link pending},
+  booktitle = {29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)}
+}
+```
+
+## Publication status and provenance
+
+Accepted to CSCW 2026 (author reported); public paper link pending
+
+Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified.
+
+## Author-provided abstract
+
+Open peer review is advocated as a way to make review more dialogic, yet evidence on whether it changes participant behavior remains scarce. We compare two transparent review designs: Nature Human Behaviour, an editor-mediated model, and International Conference on Learning Representations 2023, a discussion-based model. Treating cross-mentions, moments when one participant explicitly names another beyond the immediate dyad, as the analytic unit, we combine social network analysis of 56 NHB articles and 371 ICLR notable papers with qualitative coding grounded in Knowledge Building theory. Structurally, NHB forms hub-and-spoke networks with zero reviewer-to-reviewer reciprocity, whereas ICLR forms partial-mesh networks with significantly more direct cross-referencing. Functionally, the distribution of communicative functions is similar across venues, but who performs them differs: editors aggregate at NHB, while authors and reviewers absorb that labor at ICLR. The designs differ most in how communicative labor is distributed across roles, suggesting platforms should support it as explicit, built-in functions.
+
+
+# Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR
+
+Shiyao Wei, Youngning Zhao, Fengjiao Tu, Ran Bi, Zhichun Liu (2026). Eighth International Conference on Quantitative Ethnography (ICQE 2026).
+
+## Summary
+
+An exploratory epistemic network analysis maps 198 coded segments from reviews of 7 accepted ICLR 2024 articles on responsible AI. Using the AIR framework, the study relates reviewer confidence to how epistemic aims, ideals, and reliable processes are connected.
+
+## 方法与解读
+
+这项探索性研究使用 AIR 框架与认识网络分析，分析 ICLR 2024 七篇已接收的负责任 AI 论文评审中的 198 个编码片段，考察评审信心与认识认知结构之间的关联。
+
+## Method
+
+Epistemic network analysis of 198 coded segments from 7 accepted ICLR 2024 articles, guided by the AIR framework: aims, ideals, and reliable processes.
+
+## Scope
+
+This is an exploratory case study of seven accepted responsible-AI articles. The 198 coded segments are not 198 reviewers. Associations do not establish causation or generalize to all peer review.
+
+## Relevant citation contexts
+
+Epistemic cognition in expert evaluation, AIR-informed epistemic network analysis, and reviewer-confidence associations in responsible-AI peer review.
+
+## Sources
+
+
+
+## BibTeX
+
+```bibtex
+@inproceedings{reviewer-confidence-ena,
+  title = {Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR},
+  author = {Shiyao Wei and Youngning Zhao and Fengjiao Tu and Ran Bi and Zhichun Liu},
+  year = {2026},
+  note = {Accepted to ICQE 2026 (author reported); public paper link pending},
+  booktitle = {Eighth International Conference on Quantitative Ethnography (ICQE 2026)}
+}
+```
+
+## Publication status and provenance
+
+Accepted to ICQE 2026 (author reported); public paper link pending
+
+Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified.
+
+## Author-provided abstract
+
+Peer review is a consequential epistemic process in academic practice, yet the practices by which reviewers actually judge knowledge claims remain underexamined. Drawing on the AIR framework (aims, ideals, and reliable processes), we seek to understand the epistemic cognition reviewers present when examining knowledge-in-making, and how their confidence is associated with it. Using epistemic network analysis, we mapped co-occurrence patterns across 198 coded segments from 7 accepted 2024 International Conference on Learning Representations (ICLR) articles on responsible AI. Results show that the reviewers shared a common rubric of rigor, validity, transparency, and clarity, grounded in evidence, but confidence varied in how these dimensions were organized. In this exploratory case study, we found that more confident reviewers constructed improvement-oriented networks, linking validity, transparency, originality, and impact to comparisons with prior literature and suggestions. Less-confident reviewers constructed probe-oriented networks centered on rigor, practical applicability, and questions. This study contributes to the understanding of peer review as an epistemic practice and extends research on epistemic cognition to experts' evaluative work.
+
+
+# Who Benefits from Looking-for-Team Forums? Examining Expert-Novice Differences in Online Team Formation
+
+Ran Bi, Shiyao Wei (2026). 19th International Conference on Educational Data Mining (EDM 2026), Poster and Demo Papers.
+
+## Summary
+
+An analysis of 1,577 comments from 671 participants across 18 Kaggle team-seeking threads examines differences in attention by expertise. Higher-tier users attract more attention, while linked final team records do not show a statistically significant expertise gap in multi-member team membership.
+
+## 方法与解读
+
+研究分析 Kaggle 组队帖中不同经验层级的关注度差异，区分了论坛中的可见性优势与最终加入多人团队的结果。
+
+## Method
+
+Reply-network analysis and dyadic regression, with final team records linked for 16 competitions.
+
+## Scope
+
+Reply attention is not equivalent to successful collaboration. Lack of statistical significance does not prove equality between expertise groups.
+
+## Relevant citation contexts
+
+Expertise-related visibility in crowdsourcing forums and the distinction between conversational attention and observed team formation.
+
+## Sources
+
+- https://educationaldatamining.org/edm2026/proceedings/2026.EDM.poster-demo-papers.267/index.html
+
+## BibTeX
+
+```bibtex
+@inproceedings{team-forums-expertise,
+  title = {Who Benefits from Looking-for-Team Forums? Examining Expert-Novice Differences in Online Team Formation},
+  author = {Ran Bi and Shiyao Wei},
+  year = {2026},
+  url = {https://educationaldatamining.org/edm2026/proceedings/2026.EDM.poster-demo-papers.267/index.html},
+  booktitle = {19th International Conference on Educational Data Mining (EDM 2026), Poster and Demo Papers}
+}
+```
+
+## Publication status and provenance
+
+19th International Conference on Educational Data Mining (EDM 2026), Poster and Demo Papers
+
+See linked original sources.
+
+
+# Uncovering the Evolution of Topics about AI Painting: Dynamic Topic Modeling of 180k Discourse Data in an Online Community
+
+Shiyao Wei, Ran Bi (2024). 17th International Conference on Educational Data Mining (EDM 2024), Posters.
+
+## Summary
+
+This study applies time-based topic analysis to more than 180,000 conversation data points from an AI painting community. It explores LDA-based and BERT-related approaches to describing topics and their evolution in informal learning discussions.
+
+## 方法与解读
+
+研究通过动态主题建模分析 AI 绘画社区的 18 万余条对话数据，观察讨论主题与时间变化，为理解在线非正式学习提供计算分析方法。
+
+## Method
+
+Dynamic topic analysis using time-based LDA and a BERT-related model.
+
+## Scope
+
+Discourse topics are indicators of discussion interests; they are not direct measures of individual learning gains.
+
+## Relevant citation contexts
+
+Large-scale discourse analysis of AI-related informal learning and temporal topic modeling in online communities.
+
+## Sources
+
+- https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.71/index.html
+
+## BibTeX
+
+```bibtex
+@inproceedings{ai-painting-dynamic-topics,
+  title = {Uncovering the Evolution of Topics about AI Painting: Dynamic Topic Modeling of 180k Discourse Data in an Online Community},
+  author = {Shiyao Wei and Ran Bi},
+  year = {2024},
+  url = {https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.71/index.html},
+  booktitle = {17th International Conference on Educational Data Mining (EDM 2024), Posters}
+}
+```
+
+## Publication status and provenance
+
+17th International Conference on Educational Data Mining (EDM 2024), Posters
+
+See linked original sources.
+
+
+# Social Network and Self-representation in Megathread: Group Formation in a Data Science Crowdsourcing Community
+
+Shiyao Wei, Ran Bi (2024). 17th International Conference on Educational Data Mining (EDM 2024), Posters.
+
+## Summary
+
+Using Kaggle competition and conversation data from 2023, this paper investigates how participants represent themselves and connect during team formation. It combines social network analysis with BERTopic-based text analysis.
+
+## 方法与解读
+
+研究结合社交网络分析与 BERTopic，分析 Kaggle 组队空间中参与者如何呈现自身能力，以及群体连接如何形成。
+
+## Method
+
+Social network analysis and BERTopic on Kaggle competition and conversation data.
+
+## Scope
+
+Results concern the studied platform and discourse. They do not establish a universally effective team-matching intervention.
+
+## Relevant citation contexts
+
+Self-representation in crowdsourcing communities and joint network/text analysis of team formation.
+
+## Sources
+
+- https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.81/index.html
+
+## BibTeX
+
+```bibtex
+@inproceedings{kaggle-self-representation,
+  title = {Social Network and Self-representation in Megathread: Group Formation in a Data Science Crowdsourcing Community},
+  author = {Shiyao Wei and Ran Bi},
+  year = {2024},
+  url = {https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.81/index.html},
+  booktitle = {17th International Conference on Educational Data Mining (EDM 2024), Posters}
+}
+```
+
+## Publication status and provenance
+
+17th International Conference on Educational Data Mining (EDM 2024), Posters
+
+See linked original sources.
+
+
+# Exploring the Implementation of NLP Topic Modeling for Understanding the Dynamics of Informal Learning in an AI Painting Community
+
+Ran Bi, Shiyao Wei (2023). 16th International Conference on Educational Data Mining (EDM 2023), Posters.
+
+## Summary
+
+This paper explores LDA topic modeling as a way to study informal learning discussions in an AI painting community. The observed discussions include ethics, models, and AI painting procedures, with topic changes during the collection period.
+
+## 方法与解读
+
+研究将 LDA 主题建模用于 AI 绘画社区，分析伦理、模型和操作方法等讨论，探索在线非正式学习的主题变化。
+
+## Method
+
+Latent Dirichlet allocation on community discourse collected from November 2022 to January 2023.
+
+## Scope
+
+Topic modeling summarizes discussion patterns and requires interpretation; it does not directly measure learning attainment.
+
+## Relevant citation contexts
+
+Early applications of LDA to AI painting communities and computational analysis of informal learning discourse.
+
+## Sources
+
+- https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html
+
+## BibTeX
+
+```bibtex
+@inproceedings{ai-painting-lda,
+  title = {Exploring the Implementation of NLP Topic Modeling for Understanding the Dynamics of Informal Learning in an AI Painting Community},
+  author = {Ran Bi and Shiyao Wei},
+  year = {2023},
+  url = {https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html},
+  booktitle = {16th International Conference on Educational Data Mining (EDM 2023), Posters}
+}
+```
+
+## Publication status and provenance
+
+16th International Conference on Educational Data Mining (EDM 2023), Posters
+
+See linked original sources.
+
+
+# Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model
+
+Yi Jie Wang, Wei Chong Choo, Keng Yap Ng, Ran Bi, Peng Wei Wang (2025). Scientific Reports.
+
+## Summary
+
+This paper studies the evolution of AI-enabled healthcare using textual data and a pretrained BERT model. It provides a computational perspective on research trends in healthcare AI.
+
+## 方法与解读
+
+这篇论文利用文本数据和预训练 BERT 模型研究医疗 AI 的演进与趋势。
+
+## Method
+
+Textual analysis using a pretrained BERT model.
+
+## Scope
+
+A study of research trends is not evidence of clinical efficacy. Quantitative details require extraction from the original methods and results.
+
+## Relevant citation contexts
+
+BERT-based textual analysis of healthcare AI research trends.
+
+## Sources
+
+- https://www.nature.com/articles/s41598-025-91622-8
+
+## BibTeX
+
+```bibtex
+@article{healthcare-bert,
+  title = {Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model},
+  author = {Yi Jie Wang and Wei Chong Choo and Keng Yap Ng and Ran Bi and Peng Wei Wang},
+  year = {2025},
+  url = {https://www.nature.com/articles/s41598-025-91622-8},
+  journal = {Scientific Reports},
+  volume = {15},
+  number = {1},
+  eid = {7540},
+  doi = {10.1038/s41598-025-91622-8}
+}
+```
+
+## Publication status and provenance
+
+Scientific Reports
+
+See linked original sources.
+
+
+# SwinUNeCCt: bidirectional hash-based agent transformer for cervical cancer MRI image multi-task learning
+
+Chongshuang Yang, Zhuoyi Tan, YiJie Wang, Ran Bi, Tianliang Shi, Jing Yang, Chao Huang, Peng Jiang, Xiangyang Fu (2024). Scientific Reports.
+
+## Summary
+
+SwinUNeCCt combines a bidirectional hash-based attention mechanism with a multi-task approach to cervical cancer MRI analysis. The study introduces the DeepCervix dataset, containing imaging data from 122 patients, and evaluates the model against 3D medical imaging baselines.
+
+## 方法与解读
+
+SwinUNeCCt 针对宫颈癌 MRI 多任务分析设计双向哈希注意力机制，并基于 122 名患者的 DeepCervix 数据开展比较实验。
+
+## Method
+
+Transformer-based medical image analysis using the DeepCervix dataset.
+
+## Scope
+
+These are results under the paper’s experimental setup. They do not establish prospective clinical effectiveness or unrestricted generalization to other datasets.
+
+## Relevant citation contexts
+
+Cervical cancer MRI segmentation, multi-task medical imaging, and bidirectional hash-based attention.
+
+## Sources
+
+- https://www.nature.com/articles/s41598-024-75544-5
+
+## BibTeX
+
+```bibtex
+@article{swinunecct,
+  title = {SwinUNeCCt: bidirectional hash-based agent transformer for cervical cancer MRI image multi-task learning},
+  author = {Chongshuang Yang and Zhuoyi Tan and YiJie Wang and Ran Bi and Tianliang Shi and Jing Yang and Chao Huang and Peng Jiang and Xiangyang Fu},
+  year = {2024},
+  url = {https://www.nature.com/articles/s41598-024-75544-5},
+  journal = {Scientific Reports},
+  volume = {14},
+  number = {1},
+  eid = {24621},
+  doi = {10.1038/s41598-024-75544-5}
+}
+```
+
+## Publication status and provenance
+
+Scientific Reports
+
+See linked original sources.

@@ -1,0 +1,376 @@
+[
+  {
+    "id": "prober-ai",
+    "type": "report",
+    "title": "Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development",
+    "author": [
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Yuanyiyi",
+        "family": "Zhou"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "URL": "https://arxiv.org/abs/2605.05598",
+    "DOI": "10.48550/arXiv.2605.05598"
+  },
+  {
+    "id": "digital-distraction",
+    "type": "article-journal",
+    "title": "Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches",
+    "author": [
+      {
+        "given": "Hui",
+        "family": "Shi"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Xi",
+        "family": "Lin"
+      },
+      {
+        "given": "Yan",
+        "family": "Dai"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Journal of Educational Computing Research",
+    "URL": "https://arxiv.org/abs/2609.04125",
+    "DOI": "10.1177/07356331261429619",
+    "volume": "64",
+    "issue": "6",
+    "page": "1489-1516"
+  },
+  {
+    "id": "kaggle-expert-novice-group",
+    "type": "paper-conference",
+    "title": "Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle",
+    "author": [
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027
+        ]
+      ]
+    },
+    "container-title": "GROUP 2027",
+    "note": "Accepted to GROUP 2027 (author notification); final publication metadata pending"
+  },
+  {
+    "id": "gas-laws-epistemic-affects",
+    "type": "paper-conference",
+    "title": "“I was so confused about the gases unit until now”: Mapping the Dynamics of Epistemic Affects and Cognitive Processing in Learning Gas Laws on YouTube",
+    "author": [
+      {
+        "given": "Nuodi",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Hui",
+        "family": "Shi"
+      },
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "International Conference of the Learning Sciences (ICLS 2026), Long Papers",
+    "page": "1423-1427",
+    "note": "Long paper in ICLS 2026 proceedings (author reported)"
+  },
+  {
+    "id": "transparent-peer-review",
+    "type": "paper-conference",
+    "title": "Does Discussion Matter? Interaction Dynamics in Transparent Peer Review",
+    "author": [
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)",
+    "note": "Accepted to CSCW 2026 (author reported); public paper link pending"
+  },
+  {
+    "id": "reviewer-confidence-ena",
+    "type": "paper-conference",
+    "title": "Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR",
+    "author": [
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Youngning",
+        "family": "Zhao"
+      },
+      {
+        "given": "Fengjiao",
+        "family": "Tu"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Zhichun",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Eighth International Conference on Quantitative Ethnography (ICQE 2026)",
+    "note": "Accepted to ICQE 2026 (author reported); public paper link pending"
+  },
+  {
+    "id": "team-forums-expertise",
+    "type": "paper-conference",
+    "title": "Who Benefits from Looking-for-Team Forums? Examining Expert-Novice Differences in Online Team Formation",
+    "author": [
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "19th International Conference on Educational Data Mining (EDM 2026), Poster and Demo Papers",
+    "URL": "https://educationaldatamining.org/edm2026/proceedings/2026.EDM.poster-demo-papers.267/index.html"
+  },
+  {
+    "id": "ai-painting-dynamic-topics",
+    "type": "paper-conference",
+    "title": "Uncovering the Evolution of Topics about AI Painting: Dynamic Topic Modeling of 180k Discourse Data in an Online Community",
+    "author": [
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "17th International Conference on Educational Data Mining (EDM 2024), Posters",
+    "URL": "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.71/index.html"
+  },
+  {
+    "id": "kaggle-self-representation",
+    "type": "paper-conference",
+    "title": "Social Network and Self-representation in Megathread: Group Formation in a Data Science Crowdsourcing Community",
+    "author": [
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "17th International Conference on Educational Data Mining (EDM 2024), Posters",
+    "URL": "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.81/index.html"
+  },
+  {
+    "id": "ai-painting-lda",
+    "type": "paper-conference",
+    "title": "Exploring the Implementation of NLP Topic Modeling for Understanding the Dynamics of Informal Learning in an AI Painting Community",
+    "author": [
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "16th International Conference on Educational Data Mining (EDM 2023), Posters",
+    "URL": "https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html"
+  },
+  {
+    "id": "healthcare-bert",
+    "type": "article-journal",
+    "title": "Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model",
+    "author": [
+      {
+        "given": "Yi Jie",
+        "family": "Wang"
+      },
+      {
+        "given": "Wei Chong",
+        "family": "Choo"
+      },
+      {
+        "given": "Keng Yap",
+        "family": "Ng"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Peng Wei",
+        "family": "Wang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Scientific Reports",
+    "URL": "https://www.nature.com/articles/s41598-025-91622-8",
+    "DOI": "10.1038/s41598-025-91622-8",
+    "volume": "15",
+    "issue": "1",
+    "article-number": "7540"
+  },
+  {
+    "id": "swinunecct",
+    "type": "article-journal",
+    "title": "SwinUNeCCt: bidirectional hash-based agent transformer for cervical cancer MRI image multi-task learning",
+    "author": [
+      {
+        "given": "Chongshuang",
+        "family": "Yang"
+      },
+      {
+        "given": "Zhuoyi",
+        "family": "Tan"
+      },
+      {
+        "given": "YiJie",
+        "family": "Wang"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Tianliang",
+        "family": "Shi"
+      },
+      {
+        "given": "Jing",
+        "family": "Yang"
+      },
+      {
+        "given": "Chao",
+        "family": "Huang"
+      },
+      {
+        "given": "Peng",
+        "family": "Jiang"
+      },
+      {
+        "given": "Xiangyang",
+        "family": "Fu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Scientific Reports",
+    "URL": "https://www.nature.com/articles/s41598-024-75544-5",
+    "DOI": "10.1038/s41598-024-75544-5",
+    "volume": "14",
+    "issue": "1",
+    "article-number": "24621"
+  }
+]

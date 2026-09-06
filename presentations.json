@@ -1,0 +1,148 @@
+[
+  {
+    "id": "fast-hampel-isf-2024",
+    "title": "Fast Hampel: Enhancing Time Series Outlier Detection Performance through a Novel Implementation of the Hampel Filter",
+    "year": 2024,
+    "event": "International Symposium on Forecasting (ISF)",
+    "dates": "June 30–July 3, 2024",
+    "location": "Dijon, France",
+    "authors": [],
+    "keywords": [
+      "time series forecasting",
+      "outlier detection",
+      "Hampel filter",
+      "statistical computing"
+    ],
+    "summary": "A conference contribution on implementing the Hampel filter for time-series outlier detection. Quantitative performance claims await the abstract or slides.",
+    "source": "https://isf.forecasters.org/wp-content/uploads/isf_202406_agenda_pdf_updated.pdf",
+    "provenance": "Title appears in the indexed official ISF 2024 agenda. Ran Bi confirmed Hongtao Hu as presenter and Ran Bi as a coauthor. Complete author list and order remain pending; conference details supplied by Ran Bi.",
+    "type": "conference contribution",
+    "participant": "Ran Bi",
+    "presenter": "Hongtao Hu",
+    "participant_role": "coauthor"
+  },
+  {
+    "id": "forecasting-topics-isf-2023",
+    "title": "Evolution of Topics in Time Series Forecasting: Insights from Social Media and Research Articles",
+    "year": 2023,
+    "event": "International Symposium on Forecasting (ISF)",
+    "dates": "June 25–28, 2023",
+    "location": "Charlottesville, Virginia, United States",
+    "authors": [
+      "Ran Bi",
+      "Mahesh Joshi",
+      "Youngjin Park"
+    ],
+    "presenter": "Ran Bi",
+    "keywords": [
+      "time series forecasting",
+      "dynamic topic modeling",
+      "NLP",
+      "social media",
+      "research trends"
+    ],
+    "summary": "Dynamic topic modeling of Twitter discussions and International Journal of Forecasting articles examines how forecasting topics evolve over time.",
+    "source": "https://isf.forecasters.org/wp-content/uploads/BookOfAbstractsISF2023.pdf",
+    "provenance": "Title, presenter, author listing and research scope checked against the official ISF 2023 abstract book, p. 69. Conference dates and location supplied by the author and reflected in the official agenda.",
+    "type": "conference contribution",
+    "participant": "Ran Bi"
+  },
+  {
+    "id": "covid-forecasts-isf-2021",
+    "title": "Evolution of Statistical Models for Producing Weekly COVID-19 Forecasts",
+    "year": 2021,
+    "event": "International Symposium on Forecasting (ISF)",
+    "dates": "June 27–30, 2021",
+    "location": "Virtual",
+    "authors": [],
+    "keywords": [
+      "time series forecasting",
+      "COVID-19 forecasting",
+      "statistical models",
+      "weekly forecasts"
+    ],
+    "summary": "A conference contribution on the evolution of statistical models for weekly COVID-19 forecasting. Model specifications and forecast accuracy results have not been supplied.",
+    "source": null,
+    "provenance": "Ran Bi confirmed that he presented this talk and supplied its title, conference dates, and virtual format. Complete author list and public program entry remain pending verification.",
+    "type": "conference contribution",
+    "participant": "Ran Bi",
+    "presenter": "Ran Bi",
+    "participant_role": "presenter"
+  },
+  {
+    "id": "healthcare-patents-sge-2024",
+    "title": "Utilizing Text Mining AI Approaches in US Healthcare Patents to Inform Strategic Policy Guidance for the U.S. Government",
+    "year": 2024,
+    "event": "Society of Government Economists Annual Conference",
+    "dates": "April 5, 2024",
+    "location": "Washington, D.C., United States",
+    "authors": [
+      "Ran Bi",
+      "Yijie Wang"
+    ],
+    "presenter": "Yijie Wang",
+    "keywords": [
+      "text mining",
+      "BERT",
+      "healthcare patents",
+      "AI policy",
+      "NLP"
+    ],
+    "summary": "A study using text mining and BERT to examine U.S. healthcare AI patents and discuss policy implications. The conference program lists Ran Bi as a coauthor and Yijie Wang as presenter.",
+    "source": "https://easychair.org/smart-program/SGEAnnualConference2024/2024-04-05.html",
+    "provenance": "Title, authors, presenter, date and abstract checked against the official conference program. Location supplied by Ran Bi. No government adoption or advisory appointment is implied.",
+    "type": "conference contribution",
+    "participant": "Ran Bi"
+  },
+  {
+    "id": "machine-coding-aect-2023",
+    "title": "Can you code this for me: A pilot study exploring the cost and reliability of machine-powered data coding",
+    "year": 2023,
+    "event": "AECT Annual Convention",
+    "dates": "2023",
+    "location": null,
+    "authors": [
+      "Shiyao Wei",
+      "Ran Bi"
+    ],
+    "keywords": [
+      "human-AI interaction",
+      "educational data mining",
+      "machine-powered coding",
+      "coding reliability",
+      "AI-assisted qualitative analysis"
+    ],
+    "summary": "A pilot study addressing the cost and reliability of machine-powered data coding. No sample size, cost savings, or reliability estimates have been supplied.",
+    "source": null,
+    "provenance": "Title, author order and event supplied by Ran Bi. Public program entry and presenter pending verification.",
+    "type": "conference contribution",
+    "participant": "Ran Bi"
+  },
+  {
+    "id": "ai-literacy-aera-2024",
+    "title": "AI Literacy in the Wild: Discourse in an Online Forum of AI Painting",
+    "year": 2024,
+    "event": "AERA Annual Meeting",
+    "dates": "April 11–14, 2024",
+    "location": "Philadelphia, Pennsylvania, United States",
+    "authors_as_supplied": "Wei, S., Staudt Willet, B., & Bi, R.",
+    "authors": [
+      "Shiyao Wei",
+      "Bret Staudt Willet",
+      "Ran Bi"
+    ],
+    "keywords": [
+      "AI literacy",
+      "online communities",
+      "AI painting",
+      "human-AI interaction",
+      "informal learning"
+    ],
+    "session": "AI Literacy and Computational Thinking Education; SIG-Technology, Instruction, Cognition & Learning",
+    "summary": "A conference paper session contribution on AI literacy in an online AI painting forum. Detailed methods and empirical findings await the abstract or manuscript.",
+    "source": "https://bretsw.com/cv/",
+    "provenance": "Title, author order, April 2024 and Philadelphia checked against coauthor Bret Staudt Willet’s CV, which uses Staudt Willet, K. B. Exact conference dates and session supplied by Ran Bi; presenter not inferred.",
+    "type": "conference contribution",
+    "participant": "Ran Bi"
+  }
+]

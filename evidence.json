@@ -1,0 +1,98 @@
+[
+  {
+    "paper_id": "prober-ai",
+    "statement": "Revision guidance is gated behind a student reflection step.",
+    "kind": "design",
+    "source": "https://arxiv.org/abs/2605.05598",
+    "location": "Abstract",
+    "condition": "Shared core design across the abstract, HTML, and public README; no learning-effect claim."
+  },
+  {
+    "paper_id": "prober-ai",
+    "statement": "Controlled student learning outcomes have not been established for this prototype.",
+    "kind": "limitation",
+    "source": "https://arxiv.org/html/2605.05598v2",
+    "location": "Section 6.1, absence of controlled evaluation",
+    "condition": "Do not convert intended educational benefits into measured results."
+  },
+  {
+    "paper_id": "digital-distraction",
+    "statement": "The study analyzed data from 530 participants.",
+    "kind": "sample",
+    "source": "https://arxiv.org/abs/2609.04125",
+    "location": "Abstract",
+    "condition": "College student study; not Prober.ai participants."
+  },
+  {
+    "paper_id": "digital-distraction",
+    "statement": "Goal setting, environment structuring, and time management co-occurred with lower distraction.",
+    "kind": "association",
+    "source": "https://arxiv.org/abs/2609.04125",
+    "location": "Abstract",
+    "condition": "Association-rule and clustering results, not causal intervention effects."
+  },
+  {
+    "paper_id": "team-forums-expertise",
+    "statement": "The analysis covers 1,577 comments from 671 participants in 18 team-seeking threads.",
+    "kind": "sample",
+    "source": "https://educationaldatamining.org/edm2026/proceedings/2026.EDM.poster-demo-papers.267/index.html",
+    "location": "Abstract",
+    "condition": "Kaggle discussions from 2023."
+  },
+  {
+    "paper_id": "team-forums-expertise",
+    "statement": "The linked final-team analysis did not find a statistically significant expertise gap in multi-member membership.",
+    "kind": "finding",
+    "source": "https://educationaldatamining.org/edm2026/proceedings/2026.EDM.poster-demo-papers.267/index.html",
+    "location": "Abstract",
+    "condition": "Linked records for 16 competitions; does not establish group equivalence."
+  },
+  {
+    "paper_id": "ai-painting-dynamic-topics",
+    "statement": "The study analyzes over 180,000 conversation data points.",
+    "kind": "dataset",
+    "source": "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.71/index.html",
+    "location": "Abstract",
+    "condition": "Conversation data points, not unique participants."
+  },
+  {
+    "paper_id": "kaggle-self-representation",
+    "statement": "The study combines social network analysis and BERTopic to study Kaggle group formation.",
+    "kind": "method",
+    "source": "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.81/index.html",
+    "location": "Abstract",
+    "condition": "Characterization of a specific online community."
+  },
+  {
+    "paper_id": "ai-painting-lda",
+    "statement": "The paper applies LDA to AI painting community discourse collected from November 2022 to January 2023.",
+    "kind": "method",
+    "source": "https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html",
+    "location": "Abstract",
+    "condition": "Observed discourse topics are not direct measures of learning gains."
+  },
+  {
+    "paper_id": "healthcare-bert",
+    "statement": "The paper uses textual data and a pretrained BERT model to examine healthcare AI evolution.",
+    "kind": "method",
+    "source": "https://www.nature.com/articles/s41598-025-91622-8",
+    "location": "Title and publisher record",
+    "condition": "Detailed corpus and effect claims remain unextracted."
+  },
+  {
+    "paper_id": "swinunecct",
+    "statement": "DeepCervix includes imaging data from 122 cervical cancer patients.",
+    "kind": "dataset",
+    "source": "https://www.nature.com/articles/s41598-024-75544-5",
+    "location": "Abstract; Materials and methods, Data source and annotation",
+    "condition": "Single study dataset; patient count is not image count."
+  },
+  {
+    "paper_id": "swinunecct",
+    "statement": "The segmentation-only configuration reports DSC 0.802 and IoU 0.669.",
+    "kind": "result",
+    "source": "https://www.nature.com/articles/s41598-024-75544-5",
+    "location": "Abstract",
+    "condition": "Without a classification module; do not generalize to all model configurations."
+  }
+]

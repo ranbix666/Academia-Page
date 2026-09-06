@@ -1,0 +1,26 @@
+[
+  {
+    "id": "team-forums-expertise",
+    "type": "paper-conference",
+    "title": "Who Benefits from Looking-for-Team Forums? Examining Expert-Novice Differences in Online Team Formation",
+    "author": [
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "19th International Conference on Educational Data Mining (EDM 2026), Poster and Demo Papers",
+    "URL": "https://educationaldatamining.org/edm2026/proceedings/2026.EDM.poster-demo-papers.267/index.html"
+  }
+]

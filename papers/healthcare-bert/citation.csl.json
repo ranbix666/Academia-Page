@@ -1,0 +1,42 @@
+[
+  {
+    "id": "healthcare-bert",
+    "type": "article-journal",
+    "title": "Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model",
+    "author": [
+      {
+        "given": "Yi Jie",
+        "family": "Wang"
+      },
+      {
+        "given": "Wei Chong",
+        "family": "Choo"
+      },
+      {
+        "given": "Keng Yap",
+        "family": "Ng"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Peng Wei",
+        "family": "Wang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Scientific Reports",
+    "URL": "https://www.nature.com/articles/s41598-025-91622-8",
+    "DOI": "10.1038/s41598-025-91622-8",
+    "volume": "15",
+    "issue": "1",
+    "article-number": "7540"
+  }
+]

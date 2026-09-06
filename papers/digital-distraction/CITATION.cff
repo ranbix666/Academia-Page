@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches"
+authors:
+  - family-names: "Shi"
+    given-names: "Hui"
+  - family-names: "Bi"
+    given-names: "Ran"
+  - family-names: "Lin"
+    given-names: "Xi"
+  - family-names: "Dai"
+    given-names: "Yan"
+url: "https://arxiv.org/abs/2609.04125"
+doi: "10.1177/07356331261429619"

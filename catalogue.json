@@ -1,0 +1,216 @@
+[
+  {
+    "id": "prober-ai",
+    "title": "Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development",
+    "type": "preprint",
+    "year": 2026,
+    "authors": [
+      "Ran Bi",
+      "Shiyao Wei",
+      "Yuanyiyi Zhou"
+    ],
+    "source": "https://arxiv.org/abs/2605.05598",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "digital-distraction",
+    "title": "Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches",
+    "type": "article",
+    "year": 2026,
+    "authors": [
+      "Hui Shi",
+      "Ran Bi",
+      "Xi Lin",
+      "Yan Dai"
+    ],
+    "source": "https://arxiv.org/abs/2609.04125",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "kaggle-expert-novice-group",
+    "title": "Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle",
+    "type": "conference",
+    "year": 2027,
+    "authors": [
+      "Ran Bi",
+      "Shiyao Wei"
+    ],
+    "source": null,
+    "publication_status": "Accepted to GROUP 2027 (author notification); final publication metadata pending",
+    "provenance": "Research content checked against the author-supplied manuscript. Ran Bi confirmed acceptance to GROUP 2027 and author order: Ran Bi, Shiyao Wei, with their paper affiliations. Public publication record pending.",
+    "status": "Accepted to GROUP 2027 (author notification); final publication metadata pending",
+    "author_affiliations": {
+      "Ran Bi": "SAS Institute Inc., Cary, North Carolina, United States",
+      "Shiyao Wei": "Educational Psychology and Learning Systems, Florida State University, Tallahassee, Florida, United States"
+    }
+  },
+  {
+    "id": "gas-laws-epistemic-affects",
+    "title": "“I was so confused about the gases unit until now”: Mapping the Dynamics of Epistemic Affects and Cognitive Processing in Learning Gas Laws on YouTube",
+    "type": "conference",
+    "year": 2026,
+    "authors": [
+      "Nuodi Zhang",
+      "Ran Bi",
+      "Hui Shi",
+      "Shiyao Wei"
+    ],
+    "source": null,
+    "status": "Long paper in ICLS 2026 proceedings (author reported)",
+    "provenance": "Title, authors, abstract, methods, and page range checked against the author-supplied ICLS 2026 proceedings paper, pp. 1423–1427. Public paper URL pending."
+  },
+  {
+    "id": "transparent-peer-review",
+    "title": "Does Discussion Matter? Interaction Dynamics in Transparent Peer Review",
+    "type": "conference",
+    "year": 2026,
+    "authors": [
+      "Shiyao Wei",
+      "Ran Bi"
+    ],
+    "source": null,
+    "status": "Accepted to CSCW 2026 (author reported); public paper link pending",
+    "provenance": "Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified."
+  },
+  {
+    "id": "reviewer-confidence-ena",
+    "title": "Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR",
+    "type": "conference",
+    "year": 2026,
+    "authors": [
+      "Shiyao Wei",
+      "Youngning Zhao",
+      "Fengjiao Tu",
+      "Ran Bi",
+      "Zhichun Liu"
+    ],
+    "source": null,
+    "status": "Accepted to ICQE 2026 (author reported); public paper link pending",
+    "provenance": "Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified."
+  },
+  {
+    "id": "team-forums-expertise",
+    "title": "Who Benefits from Looking-for-Team Forums? Examining Expert-Novice Differences in Online Team Formation",
+    "type": "conference",
+    "year": 2026,
+    "authors": [
+      "Ran Bi",
+      "Shiyao Wei"
+    ],
+    "source": "https://educationaldatamining.org/edm2026/proceedings/2026.EDM.poster-demo-papers.267/index.html",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "ai-painting-dynamic-topics",
+    "title": "Uncovering the Evolution of Topics about AI Painting: Dynamic Topic Modeling of 180k Discourse Data in an Online Community",
+    "type": "conference",
+    "year": 2024,
+    "authors": [
+      "Shiyao Wei",
+      "Ran Bi"
+    ],
+    "source": "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.71/index.html",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "kaggle-self-representation",
+    "title": "Social Network and Self-representation in Megathread: Group Formation in a Data Science Crowdsourcing Community",
+    "type": "conference",
+    "year": 2024,
+    "authors": [
+      "Shiyao Wei",
+      "Ran Bi"
+    ],
+    "source": "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.81/index.html",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "ai-painting-lda",
+    "title": "Exploring the Implementation of NLP Topic Modeling for Understanding the Dynamics of Informal Learning in an AI Painting Community",
+    "type": "conference",
+    "year": 2023,
+    "authors": [
+      "Ran Bi",
+      "Shiyao Wei"
+    ],
+    "source": "https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "healthcare-bert",
+    "title": "Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model",
+    "type": "article",
+    "year": 2025,
+    "authors": [
+      "Yi Jie Wang",
+      "Wei Chong Choo",
+      "Keng Yap Ng",
+      "Ran Bi",
+      "Peng Wei Wang"
+    ],
+    "source": "https://www.nature.com/articles/s41598-025-91622-8",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "swinunecct",
+    "title": "SwinUNeCCt: bidirectional hash-based agent transformer for cervical cancer MRI image multi-task learning",
+    "type": "article",
+    "year": 2024,
+    "authors": [
+      "Chongshuang Yang",
+      "Zhuoyi Tan",
+      "YiJie Wang",
+      "Ran Bi",
+      "Tianliang Shi",
+      "Jing Yang",
+      "Chao Huang",
+      "Peng Jiang",
+      "Xiangyang Fu"
+    ],
+    "source": "https://www.nature.com/articles/s41598-024-75544-5",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "mk-pad",
+    "title": "MK-pad: a Mouse+Keyboard input technique for distance interaction through a mobile tablet device",
+    "type": "conference",
+    "year": 2013,
+    "authors_as_supplied": "C Lv, B Yuan, R Bi, N Diniz, MLD Wong; Hai-Ning Liang also confirmed as coauthor. Complete author order pending.",
+    "source": "https://doi.org/10.1145/2525194.2525260",
+    "status": "Hai-Ning Liang confirmed as coauthor; full author order pending"
+  },
+  {
+    "id": "hierarchical-modeling-patent",
+    "title": "Hierarchical modeling node for visual forecasting",
+    "type": "patent",
+    "year": 2025,
+    "number": "US12340445B1",
+    "source": "https://patents.google.com/patent/US12340445B1/en",
+    "status": "Inventor order checked against Google Patents",
+    "authors": [
+      "Michele Angelo Trovero",
+      "Mahesh Vijaykumar Joshi",
+      "Steven Christopher Mills",
+      "Phillip Mark Helmkamp",
+      "Youngjin Park",
+      "Iman Vasheghani Farahani",
+      "Rajib Nath",
+      "Kritika Misra",
+      "Vilochan Suresh Muley",
+      "Ran Bi"
+    ],
+    "publication_date": "2025-06-24"
+  },
+  {
+    "id": "advection-diffusion-thesis",
+    "title": "Numerical Approaches for Advection-Diffusion Equations Without and with an Interface",
+    "type": "thesis",
+    "year": 2020,
+    "authors": [
+      "Ran Bi"
+    ],
+    "institution": "North Carolina State University",
+    "source": "https://www.proquest.com/openview/cf8252020c15860ce11689060c83b431/1?pq-origsite=gscholar&cbl=51922&diss=y",
+    "status": "Year and ProQuest link supplied by author"
+  }
+]

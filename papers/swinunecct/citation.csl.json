@@ -1,0 +1,58 @@
+[
+  {
+    "id": "swinunecct",
+    "type": "article-journal",
+    "title": "SwinUNeCCt: bidirectional hash-based agent transformer for cervical cancer MRI image multi-task learning",
+    "author": [
+      {
+        "given": "Chongshuang",
+        "family": "Yang"
+      },
+      {
+        "given": "Zhuoyi",
+        "family": "Tan"
+      },
+      {
+        "given": "YiJie",
+        "family": "Wang"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Tianliang",
+        "family": "Shi"
+      },
+      {
+        "given": "Jing",
+        "family": "Yang"
+      },
+      {
+        "given": "Chao",
+        "family": "Huang"
+      },
+      {
+        "given": "Peng",
+        "family": "Jiang"
+      },
+      {
+        "given": "Xiangyang",
+        "family": "Fu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Scientific Reports",
+    "URL": "https://www.nature.com/articles/s41598-024-75544-5",
+    "DOI": "10.1038/s41598-024-75544-5",
+    "volume": "14",
+    "issue": "1",
+    "article-number": "24621"
+  }
+]

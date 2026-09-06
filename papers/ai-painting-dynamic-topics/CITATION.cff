@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Uncovering the Evolution of Topics about AI Painting: Dynamic Topic Modeling of 180k Discourse Data in an Online Community"
+authors:
+  - family-names: "Wei"
+    given-names: "Shiyao"
+  - family-names: "Bi"
+    given-names: "Ran"
+url: "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.71/index.html"

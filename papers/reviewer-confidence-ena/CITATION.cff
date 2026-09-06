@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR"
+authors:
+  - family-names: "Wei"
+    given-names: "Shiyao"
+  - family-names: "Zhao"
+    given-names: "Youngning"
+  - family-names: "Tu"
+    given-names: "Fengjiao"
+  - family-names: "Bi"
+    given-names: "Ran"
+  - family-names: "Liu"
+    given-names: "Zhichun"

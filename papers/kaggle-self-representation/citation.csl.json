@@ -1,0 +1,26 @@
+[
+  {
+    "id": "kaggle-self-representation",
+    "type": "paper-conference",
+    "title": "Social Network and Self-representation in Megathread: Group Formation in a Data Science Crowdsourcing Community",
+    "author": [
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "17th International Conference on Educational Data Mining (EDM 2024), Posters",
+    "URL": "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.81/index.html"
+  }
+]

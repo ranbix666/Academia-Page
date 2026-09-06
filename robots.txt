@@ -1,0 +1,11 @@
+# Search discovery and model-training crawling are independent settings.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ranbix666.github.io/Academia-Page/sitemap.xml

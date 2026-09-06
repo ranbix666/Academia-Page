@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reviewer-confidence-ena",
+    "type": "paper-conference",
+    "title": "Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR",
+    "author": [
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Youngning",
+        "family": "Zhao"
+      },
+      {
+        "given": "Fengjiao",
+        "family": "Tu"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Zhichun",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Eighth International Conference on Quantitative Ethnography (ICQE 2026)",
+    "note": "Accepted to ICQE 2026 (author reported); public paper link pending"
+  }
+]

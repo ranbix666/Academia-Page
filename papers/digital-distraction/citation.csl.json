@@ -1,0 +1,38 @@
+[
+  {
+    "id": "digital-distraction",
+    "type": "article-journal",
+    "title": "Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches",
+    "author": [
+      {
+        "given": "Hui",
+        "family": "Shi"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Xi",
+        "family": "Lin"
+      },
+      {
+        "given": "Yan",
+        "family": "Dai"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Journal of Educational Computing Research",
+    "URL": "https://arxiv.org/abs/2609.04125",
+    "DOI": "10.1177/07356331261429619",
+    "volume": "64",
+    "issue": "6",
+    "page": "1489-1516"
+  }
+]

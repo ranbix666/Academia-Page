@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model"
+authors:
+  - family-names: "Wang"
+    given-names: "Yi Jie"
+  - family-names: "Choo"
+    given-names: "Wei Chong"
+  - family-names: "Ng"
+    given-names: "Keng Yap"
+  - family-names: "Bi"
+    given-names: "Ran"
+  - family-names: "Wang"
+    given-names: "Peng Wei"
+url: "https://www.nature.com/articles/s41598-025-91622-8"
+doi: "10.1038/s41598-025-91622-8"
+date-released: "2025-03-04"

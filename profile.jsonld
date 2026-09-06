@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://ranbix666.github.io/Academia-Page/index.html#ran-bi",
+      "name": "Ran Bi",
+      "description": "I am a research statistician and software developer working on time series forecasting, statistical computing, educational data mining, and human-AI interaction. My forecasting work spans outlier detection, weekly COVID-19 forecasting, and topic modeling of forecasting research. I also use natural language processing and network analysis to study learning, collaboration, and how AI can support students’ reasoning.",
+      "url": "https://ranbix666.github.io/Academia-Page/index.html",
+      "sameAs": [
+        "https://scholar.google.com/citations?user=H1_5fvsAAAAJ&hl=en",
+        "https://github.com/ranbix666"
+      ],
+      "knowsAbout": [
+        "time series forecasting",
+        "statistical modeling",
+        "educational data mining",
+        "learning analytics",
+        "natural language processing",
+        "topic modeling",
+        "social network analysis",
+        "human-AI interaction",
+        "AI-assisted writing",
+        "self-regulated learning",
+        "epistemic affects",
+        "epistemic cognition",
+        "epistemic network analysis",
+        "transparent peer review",
+        "reviewer confidence",
+        "quantitative ethnography",
+        "Hampel filter",
+        "time series outlier detection",
+        "COVID-19 forecasting",
+        "healthcare patent analysis",
+        "AI literacy",
+        "machine-powered data coding"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "North Carolina State University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Liverpool"
+        }
+      ],
+      "award": [
+        "Second place, NYEdTech Hackathon 2026 (Prober.ai team)"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ranbix666.github.io/Academia-Page/index.html#profile",
+      "url": "https://ranbix666.github.io/Academia-Page/index.html",
+      "name": "Ran Bi | Forecasting, Educational Data Mining & Human-AI Interaction",
+      "mainEntity": {
+        "@id": "https://ranbix666.github.io/Academia-Page/index.html#ran-bi"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ranbix666.github.io/Academia-Page/index.html#website",
+      "url": "https://ranbix666.github.io/Academia-Page/index.html",
+      "name": "Ran Bi | Forecasting, Educational Data Mining & Human-AI Interaction",
+      "about": {
+        "@id": "https://ranbix666.github.io/Academia-Page/index.html#ran-bi"
+      }
+    }
+  ]
+}

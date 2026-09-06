@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Exploring the Implementation of NLP Topic Modeling for Understanding the Dynamics of Informal Learning in an AI Painting Community"
+authors:
+  - family-names: "Bi"
+    given-names: "Ran"
+  - family-names: "Wei"
+    given-names: "Shiyao"
+url: "https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html"

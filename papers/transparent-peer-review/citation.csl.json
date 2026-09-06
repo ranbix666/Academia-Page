@@ -1,0 +1,26 @@
+[
+  {
+    "id": "transparent-peer-review",
+    "type": "paper-conference",
+    "title": "Does Discussion Matter? Interaction Dynamics in Transparent Peer Review",
+    "author": [
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)",
+    "note": "Accepted to CSCW 2026 (author reported); public paper link pending"
+  }
+]

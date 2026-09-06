@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development"
+authors:
+  - family-names: "Bi"
+    given-names: "Ran"
+  - family-names: "Wei"
+    given-names: "Shiyao"
+  - family-names: "Zhou"
+    given-names: "Yuanyiyi"
+url: "https://arxiv.org/abs/2605.05598"
+doi: "10.48550/arXiv.2605.05598"
+date-released: "2026-05-07"

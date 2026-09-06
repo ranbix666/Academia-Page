@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle"
+authors:
+  - family-names: "Bi"
+    given-names: "Ran"
+  - family-names: "Wei"
+    given-names: "Shiyao"

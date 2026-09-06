@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Social Network and Self-representation in Megathread: Group Formation in a Data Science Crowdsourcing Community"
+authors:
+  - family-names: "Wei"
+    given-names: "Shiyao"
+  - family-names: "Bi"
+    given-names: "Ran"
+url: "https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.81/index.html"

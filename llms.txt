@@ -1,0 +1,93 @@
+# Ran Bi: research and publications
+
+> Forecasting, learning, and human-AI interaction.
+
+I am a research statistician and software developer working on time series forecasting, statistical computing, educational data mining, and human-AI interaction. My forecasting work spans outlier detection, weekly COVID-19 forecasting, and topic modeling of forecasting research. I also use natural language processing and network analysis to study learning, collaboration, and how AI can support students’ reasoning.
+
+Keywords: time series forecasting, statistical modeling, educational data mining, learning analytics, natural language processing, topic modeling, social network analysis, human-AI interaction, AI-assisted writing, self-regulated learning, epistemic affects, epistemic cognition, epistemic network analysis, transparent peer review, reviewer confidence, quantitative ethnography, Hampel filter, time series outlier detection, COVID-19 forecasting, healthcare patent analysis, AI literacy, machine-powered data coding
+
+## Researcher
+
+- [Biography](https://ranbix666.github.io/Academia-Page/about.md)
+- [Google Scholar](https://scholar.google.com/citations?user=H1_5fvsAAAAJ&hl=en)
+- [GitHub](https://github.com/ranbix666)
+
+## Papers
+
+- [Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development](https://ranbix666.github.io/Academia-Page/papers/prober-ai/summary.md): 2026; arXiv. Prober.ai presents a writing environment that asks students targeted questions about their arguments and requires a written reflection before unlocking revision guidance. Persona-based questioning and structured model outputs turn the feedback sequence into an explicit part of the learning design. Original source: https://arxiv.org/abs/2605.05598
+- [Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches](https://ranbix666.github.io/Academia-Page/papers/digital-distraction/summary.md): 2026; Journal of Educational Computing Research. A study of 530 college students uses association rule mining and clustering to examine learning-strategy profiles associated with lower digital distraction. Goal setting, environment structuring, and time management appear consistently in lower-distraction profiles. Original source: https://arxiv.org/abs/2609.04125
+- [Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle](https://ranbix666.github.io/Academia-Page/papers/kaggle-expert-novice-group/summary.md): 2027; Accepted to GROUP 2027 (author notification); final publication metadata pending. Two complementary studies of 18 Kaggle competitions examine who joins team-seeking forums, who attracts attention and forms teams, and how engagement relates to competition performance. Study 1 covers 671 forum participants; Study 2 links 219 users to private leaderboard outcomes. Original source: Public paper link pending; author-provided record.
+- [“I was so confused about the gases unit until now”: Mapping the Dynamics of Epistemic Affects and Cognitive Processing in Learning Gas Laws on YouTube](https://ranbix666.github.io/Academia-Page/papers/gas-laws-epistemic-affects/summary.md): 2026; Long paper in ICLS 2026 proceedings (author reported). An exploratory study of 131 YouTube videos and 18,290 viewer comments examines how epistemic affects co-occur with cognitive processing in gas-laws learning. Human-in-the-loop, AI-assisted coding uses epistemic affects and Bloom’s taxonomy. Original source: Public paper link pending; author-provided record.
+- [Does Discussion Matter? Interaction Dynamics in Transparent Peer Review](https://ranbix666.github.io/Academia-Page/papers/transparent-peer-review/summary.md): 2026; Accepted to CSCW 2026 (author reported); public paper link pending. Comparing 56 Nature Human Behaviour articles and 371 ICLR 2023 notable papers, this study examines cross-mentions in editor-mediated and discussion-based transparent peer review. It finds different interaction structures and distributions of communicative labor across editors, authors, and reviewers. Original source: Public paper link pending; author-provided record.
+- [Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR](https://ranbix666.github.io/Academia-Page/papers/reviewer-confidence-ena/summary.md): 2026; Accepted to ICQE 2026 (author reported); public paper link pending. An exploratory epistemic network analysis maps 198 coded segments from reviews of 7 accepted ICLR 2024 articles on responsible AI. Using the AIR framework, the study relates reviewer confidence to how epistemic aims, ideals, and reliable processes are connected. Original source: Public paper link pending; author-provided record.
+- [Who Benefits from Looking-for-Team Forums? Examining Expert-Novice Differences in Online Team Formation](https://ranbix666.github.io/Academia-Page/papers/team-forums-expertise/summary.md): 2026; 19th International Conference on Educational Data Mining (EDM 2026), Poster and Demo Papers. An analysis of 1,577 comments from 671 participants across 18 Kaggle team-seeking threads examines differences in attention by expertise. Higher-tier users attract more attention, while linked final team records do not show a statistically significant expertise gap in multi-member team membership. Original source: https://educationaldatamining.org/edm2026/proceedings/2026.EDM.poster-demo-papers.267/index.html
+- [Uncovering the Evolution of Topics about AI Painting: Dynamic Topic Modeling of 180k Discourse Data in an Online Community](https://ranbix666.github.io/Academia-Page/papers/ai-painting-dynamic-topics/summary.md): 2024; 17th International Conference on Educational Data Mining (EDM 2024), Posters. This study applies time-based topic analysis to more than 180,000 conversation data points from an AI painting community. It explores LDA-based and BERT-related approaches to describing topics and their evolution in informal learning discussions. Original source: https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.71/index.html
+- [Social Network and Self-representation in Megathread: Group Formation in a Data Science Crowdsourcing Community](https://ranbix666.github.io/Academia-Page/papers/kaggle-self-representation/summary.md): 2024; 17th International Conference on Educational Data Mining (EDM 2024), Posters. Using Kaggle competition and conversation data from 2023, this paper investigates how participants represent themselves and connect during team formation. It combines social network analysis with BERTopic-based text analysis. Original source: https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.81/index.html
+- [Exploring the Implementation of NLP Topic Modeling for Understanding the Dynamics of Informal Learning in an AI Painting Community](https://ranbix666.github.io/Academia-Page/papers/ai-painting-lda/summary.md): 2023; 16th International Conference on Educational Data Mining (EDM 2023), Posters. This paper explores LDA topic modeling as a way to study informal learning discussions in an AI painting community. The observed discussions include ethics, models, and AI painting procedures, with topic changes during the collection period. Original source: https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html
+- [Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model](https://ranbix666.github.io/Academia-Page/papers/healthcare-bert/summary.md): 2025; Scientific Reports. This paper studies the evolution of AI-enabled healthcare using textual data and a pretrained BERT model. It provides a computational perspective on research trends in healthcare AI. Original source: https://www.nature.com/articles/s41598-025-91622-8
+- [SwinUNeCCt: bidirectional hash-based agent transformer for cervical cancer MRI image multi-task learning](https://ranbix666.github.io/Academia-Page/papers/swinunecct/summary.md): 2024; Scientific Reports. SwinUNeCCt combines a bidirectional hash-based attention mechanism with a multi-task approach to cervical cancer MRI analysis. The study introduces the DeepCervix dataset, containing imaging data from 122 patients, and evaluates the model against 3D medical imaging baselines. Original source: https://www.nature.com/articles/s41598-024-75544-5
+
+## Reference files
+
+- [BibTeX](https://ranbix666.github.io/Academia-Page/publications.bib)
+- [CSL JSON](https://ranbix666.github.io/Academia-Page/publications.csl.json)
+- [Evidence records](https://ranbix666.github.io/Academia-Page/evidence.json)
+
+
+## Conference contributions
+
+### Fast Hampel: Enhancing Time Series Outlier Detection Performance through a Novel Implementation of the Hampel Filter
+2024; International Symposium on Forecasting (ISF); June 30–July 3, 2024; Dijon, France
+Authors: Complete author list pending
+Ran Bi role: coauthor
+Presenter: Hongtao Hu
+A conference contribution on implementing the Hampel filter for time-series outlier detection. Quantitative performance claims await the abstract or slides.
+Keywords: time series forecasting, outlier detection, Hampel filter, statistical computing
+Provenance: Title appears in the indexed official ISF 2024 agenda. Ran Bi confirmed Hongtao Hu as presenter and Ran Bi as a coauthor. Complete author list and order remain pending; conference details supplied by Ran Bi.
+Source: https://isf.forecasters.org/wp-content/uploads/isf_202406_agenda_pdf_updated.pdf
+
+### Evolution of Topics in Time Series Forecasting: Insights from Social Media and Research Articles
+2023; International Symposium on Forecasting (ISF); June 25–28, 2023; Charlottesville, Virginia, United States
+Authors: Ran Bi, Mahesh Joshi, Youngjin Park
+Presenter: Ran Bi
+Dynamic topic modeling of Twitter discussions and International Journal of Forecasting articles examines how forecasting topics evolve over time.
+Keywords: time series forecasting, dynamic topic modeling, NLP, social media, research trends
+Provenance: Title, presenter, author listing and research scope checked against the official ISF 2023 abstract book, p. 69. Conference dates and location supplied by the author and reflected in the official agenda.
+Source: https://isf.forecasters.org/wp-content/uploads/BookOfAbstractsISF2023.pdf
+
+### Evolution of Statistical Models for Producing Weekly COVID-19 Forecasts
+2021; International Symposium on Forecasting (ISF); June 27–30, 2021; Virtual
+Authors: Complete author list pending
+Ran Bi role: presenter
+Presenter: Ran Bi
+A conference contribution on the evolution of statistical models for weekly COVID-19 forecasting. Model specifications and forecast accuracy results have not been supplied.
+Keywords: time series forecasting, COVID-19 forecasting, statistical models, weekly forecasts
+Provenance: Ran Bi confirmed that he presented this talk and supplied its title, conference dates, and virtual format. Complete author list and public program entry remain pending verification.
+Source: Author-provided record
+
+### Utilizing Text Mining AI Approaches in US Healthcare Patents to Inform Strategic Policy Guidance for the U.S. Government
+2024; Society of Government Economists Annual Conference; April 5, 2024; Washington, D.C., United States
+Authors: Ran Bi, Yijie Wang
+Presenter: Yijie Wang
+A study using text mining and BERT to examine U.S. healthcare AI patents and discuss policy implications. The conference program lists Ran Bi as a coauthor and Yijie Wang as presenter.
+Keywords: text mining, BERT, healthcare patents, AI policy, NLP
+Provenance: Title, authors, presenter, date and abstract checked against the official conference program. Location supplied by Ran Bi. No government adoption or advisory appointment is implied.
+Source: https://easychair.org/smart-program/SGEAnnualConference2024/2024-04-05.html
+
+### Can you code this for me: A pilot study exploring the cost and reliability of machine-powered data coding
+2023; AECT Annual Convention; 2023; Location pending
+Authors: Shiyao Wei, Ran Bi
+Presenter: Not verified
+A pilot study addressing the cost and reliability of machine-powered data coding. No sample size, cost savings, or reliability estimates have been supplied.
+Keywords: human-AI interaction, educational data mining, machine-powered coding, coding reliability, AI-assisted qualitative analysis
+Provenance: Title, author order and event supplied by Ran Bi. Public program entry and presenter pending verification.
+Source: Author-provided record
+
+### AI Literacy in the Wild: Discourse in an Online Forum of AI Painting
+2024; AERA Annual Meeting; April 11–14, 2024; Philadelphia, Pennsylvania, United States
+Authors: Shiyao Wei, Bret Staudt Willet, Ran Bi
+Presenter: Not verified
+A conference paper session contribution on AI literacy in an online AI painting forum. Detailed methods and empirical findings await the abstract or manuscript.
+Keywords: AI literacy, online communities, AI painting, human-AI interaction, informal learning
+Provenance: Title, author order, April 2024 and Philadelphia checked against coauthor Bret Staudt Willet’s CV, which uses Staudt Willet, K. B. Exact conference dates and session supplied by Ran Bi; presenter not inferred.
+Source: https://bretsw.com/cv/

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "prober-ai",
+    "type": "report",
+    "title": "Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development",
+    "author": [
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Shiyao",
+        "family": "Wei"
+      },
+      {
+        "given": "Yuanyiyi",
+        "family": "Zhou"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "URL": "https://arxiv.org/abs/2605.05598",
+    "DOI": "10.48550/arXiv.2605.05598"
+  }
+]
