@@ -1,6 +1,6 @@
-# Does Discussion Matter? Interaction Dynamics in Transparent Peer Review
+# Does Discussion Matter? Interaction Dynamics in Open Peer Review
 
-Shiyao Wei, Ran Bi (2026). 29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026).
+Shiyao Wei, Ran Bi (2026). Companion Proceedings of the 29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026).
 
 ## Summary
 
@@ -16,7 +16,7 @@ Social network analysis of cross-mentions and qualitative coding grounded in Kno
 
 ## Scope
 
-The author-provided abstract describes an observational comparison across two venues. Differences cannot isolate a causal effect of platform design; effect sizes and detailed statistical tests require the full manuscript.
+An observational comparison across two venues. Differences cannot isolate a causal effect of platform design.
 
 ## Relevant citation contexts
 
@@ -24,25 +24,30 @@ Transparent peer review design, cross-mention networks, and the distribution of 
 
 ## Sources
 
-
+- https://dl.acm.org/doi/10.1145/3785651.3831562
+- https://arxiv.org/abs/2609.13181
 
 ## BibTeX
 
 ```bibtex
 @inproceedings{transparent-peer-review,
-  title = {Does Discussion Matter? Interaction Dynamics in Transparent Peer Review},
+  title = {Does Discussion Matter? Interaction Dynamics in Open Peer Review},
   author = {Shiyao Wei and Ran Bi},
   year = {2026},
-  note = {Accepted to CSCW 2026 (author reported); public paper link pending},
-  booktitle = {29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)}
+  url = {https://dl.acm.org/doi/10.1145/3785651.3831562},
+  note = {Published at CSCW 2026 (ACM)},
+  booktitle = {Companion Proceedings of the 29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)},
+  doi = {10.1145/3785651.3831562},
+  eprint = {2609.13181},
+  archivePrefix = {arXiv}
 }
 ```
 
 ## Publication status and provenance
 
-Accepted to CSCW 2026 (author reported); public paper link pending
+Published at CSCW 2026 (ACM)
 
-Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified.
+Verified against the ACM DOI record (via OpenAlex, checked 2026-12-20) and arXiv 2609.13181.
 
 ## Author-provided abstract
 

@@ -1,6 +1,6 @@
 {
   "author": "Ran Bi",
-  "updated": "2026-09-06",
+  "updated": "2026-12-20",
   "coverage": "selected publications",
   "papers": [
     {
@@ -41,9 +41,70 @@
         "https://github.com/ranbix666/EDTech-Hackathon/blob/main/README.md"
       ],
       "related": [
-        "digital-distraction"
+        "digital-distraction",
+        "empathic-responses-role-playing-agent"
       ],
-      "version_note": "Author-confirmed version history: the initial Gemini-based prototype was developed for the NYEdTech Hackathon; HTML v2 describes the later GPT-5.6 iteration optimized during OpenAI Build Week. Implementation details should be cited with their version."
+      "version_note": "Author-confirmed version history: the initial Gemini-based prototype was developed for the NYEdTech Hackathon; HTML v2 describes the later GPT-5.6 iteration optimized during OpenAI Build Week. Implementation details should be cited with their version.",
+      "abstract": "The proliferation of large language models (LLMs) in educational settings has paradoxically undermined the cognitive processes they purport to support. Students increasingly outsource critical thinking to AI assistants that generate polished text on demand, resulting in measurable cognitive debt and diminished argumentative reasoning skills. We present Prober.ai, a web-based writing environment that inverts the conventional AI-tutoring paradigm: rather than generating or rewriting student text, the system constrains an LLM—OpenAI GPT-5.6, accessed through the Responses API with schema-constrained Structured Outputs—through persona-specific system prompts to produce only targeted, inquiry-based questions about argumentative weaknesses. A two-phase interaction architecture—Challenge and Unlock—implements a pedagogical friction mechanism whereby revision suggestions are gated behind an intelligent reflection gate: the student’s written defense is first assessed for substance and, if it is thin, coached rather than answered, so that cognitive effort provably precedes support. The system is grounded in Toulmin’s argumentation theory, research on peer feedforward questioning mechanisms, and evidence on AI-induced cognitive debt, and it is fully instrumented for classroom study. A functional prototype was developed during OpenAI Build Week, with the application itself engineered using Codex (running on the GPT-5.6 Terra model) as the coding agent. We describe the system architecture, the methodology for constraining GPT-5.6 to pedagogically aligned JSON schemas via Structured Outputs, the design of the reflection gate, and implications for scalable, cognition-preserving AI integration in writing education.",
+      "abstract_source": "https://arxiv.org/abs/2605.05598v2",
+      "abstract_version": "v2",
+      "pdf_mirror_allowed": true,
+      "pdf_mirror_version": "arXiv v2"
+    },
+    {
+      "id": "empathic-responses-role-playing-agent",
+      "year": 2026,
+      "title": "Modeling the Dynamic Interplay of Students' Empathic Responses and Problem Solving During Interaction with a Role-Playing AI Agent",
+      "authors": [
+        "Hui Shi",
+        "Yun Lu",
+        "Peiyu Wang",
+        "Xinyue Zhao",
+        "Ran Bi",
+        "Heng Luo"
+      ],
+      "type": "preprint",
+      "venue": "arXiv",
+      "arxiv": "2612.16227",
+      "version": "v1",
+      "date": "2026-12-10",
+      "source": "https://arxiv.org/abs/2612.16227",
+      "pdf": "https://arxiv.org/pdf/2612.16227",
+      "publication_status": "Preprint (arXiv); not peer reviewed",
+      "author_affiliations": {
+        "Hui Shi": "Faculty of Artificial Intelligence in Education, Central China Normal University",
+        "Yun Lu": "Faculty of Artificial Intelligence in Education, Central China Normal University",
+        "Peiyu Wang": "Faculty of Artificial Intelligence in Education, Central China Normal University",
+        "Xinyue Zhao": "Faculty of Artificial Intelligence in Education, Central China Normal University",
+        "Ran Bi": "SAS Institute Inc.",
+        "Heng Luo": "Faculty of Artificial Intelligence in Education, Central China Normal University"
+      },
+      "topics": [
+        "Student–agent collaboration",
+        "Collaborative problem solving",
+        "Empathy",
+        "Hidden Markov models",
+        "Learning analytics"
+      ],
+      "summary": "Fifty-one college students each held a 30-minute consultation with a role-playing AI agent representing a teacher whose lesson had failed. Coding every student utterance for empathic response and problem-solving behavior, multichannel hidden Markov models identify four joint states and sequence clustering describes four exploratory trajectory profiles.",
+      "summary_zh": "51 名大学生与扮演“课堂失败的教师”的 AI 智能体进行 30 分钟咨询。研究对学生每句话的共情回应与问题解决行为编码，用多通道隐马尔可夫模型识别出四种联合状态，并用序列聚类描述四类探索性轨迹。",
+      "methods": "Utterance-level coding of empathic response and problem-solving behavior; multichannel hidden Markov models; sequence analysis with hierarchical clustering. Agent turns served as coding context but were not modeled.",
+      "finding": "Four joint states emerged (Responsive Solution, Information Inquiry, Critical Diagnosis, Acknowledging Negotiation). Four exploratory trajectory profiles (Convergent, Prolonged Inquiry, Diversifying, Cycling) share a broad movement from inquiry toward solution construction but differ in how long inquiry persists and how often students switch states.",
+      "limitations": "Exploratory, single-task study with 51 students; the authors note that the shared inquiry-to-solution movement partly mirrors the structure of the consultation. Trajectory profiles are descriptive, not causal, and agent turns were not modeled. This is a preprint and has not been peer reviewed.",
+      "cite_for": "Process-oriented learning analytics of how students coordinate empathy and problem solving with role-playing AI agents; multichannel HMM and sequence analysis of student–agent dialogue.",
+      "question": "How do students' empathic responses and problem-solving behaviors unfold over time when they work with a role-playing AI agent?",
+      "answer": "This preprint models 51 students' consultations with a role-playing teacher agent using multichannel hidden Markov models, finding four joint empathy–problem-solving states and four exploratory trajectory profiles that move from inquiry toward solution construction at different paces.",
+      "sources": [
+        "https://arxiv.org/abs/2612.16227"
+      ],
+      "related": [
+        "prober-ai"
+      ],
+      "abstract": "As AI agents become increasingly involved in problem solving, it is important to understand how students coordinate cognitive and social processes when working with them. This study examined how students’ empathic responses and problem-solving behaviors co-occurred over time while they collaborated with a role-playing agent that represented a human stakeholder, i.e., a virtual teacher whose lesson had failed. Fifty-one college students completed a 30-minute consultation with the agent. Each student utterance was coded for its empathic response to the teacher’s expressed perspective and for its problem-solving behavior. Agent turns served as coding context but were not modeled. Multichannel hidden Markov models identified latent joint states, and sequence analysis with hierarchical clustering described students’ state trajectories. Four joint states emerged: Responsive Solution, Information Inquiry, Critical Diagnosis, and Acknowledging Negotiation. Four exploratory trajectory profiles (Convergent, Prolonged Inquiry, Diversifying, and Cycling) shared a broad movement from inquiry toward solution construction, which partly mirrors the structure of the consultation, but differed in how long inquiry persisted and how often students switched states. The study illustrates how process-oriented learning analytics can describe the joint unfolding of students’ social and cognitive behaviors during interaction with educational agents.",
+      "abstract_source": "https://arxiv.org/abs/2612.16227",
+      "provenance": "Title, author order, affiliations and abstract checked against the arXiv manuscript (arXiv:2612.16227). Posting date from the OpenAlex record of the arXiv version (W7250277230). The manuscript uses a journal template with placeholder dates; no journal acceptance is claimed.",
+      "pdf_mirror_allowed": true,
+      "pdf_mirror_version": "arXiv v1"
     },
     {
       "id": "digital-distraction",
@@ -95,14 +156,16 @@
         "Ran Bi",
         "Shiyao Wei"
       ],
-      "type": "conference",
-      "year": 2027,
-      "date": "2027",
-      "venue": "GROUP 2027",
-      "accepted": true,
-      "publication_status": "Accepted to GROUP 2027 (author notification); final publication metadata pending",
-      "source": null,
-      "sources": [],
+      "type": "article",
+      "year": 2026,
+      "date": "2026-12-17",
+      "venue": "Proceedings of the ACM on Human-Computer Interaction",
+      "publication_status": "Published in PACM HCI 11(1), GROUP 2027 issue (open access)",
+      "source": "https://doi.org/10.1145/3859442",
+      "sources": [
+        "https://doi.org/10.1145/3859442",
+        "https://arxiv.org/abs/2611.18983"
+      ],
       "topics": [
         "Team formation",
         "Kaggle",
@@ -115,20 +178,27 @@
       "summary": "Two complementary studies of 18 Kaggle competitions examine who joins team-seeking forums, who attracts attention and forms teams, and how engagement relates to competition performance. Study 1 covers 671 forum participants; Study 2 links 219 users to private leaderboard outcomes.",
       "summary_zh": "研究通过 18 场 Kaggle 竞赛中的两项分析，区分论坛参与、可见组队结果与竞赛成绩。第一项研究覆盖 671 名论坛参与者，第二项将 219 名用户的参与行为与私有排行榜成绩关联。",
       "methods": "Reply-network analysis, expertise-group comparisons, verified team-roster linkage for 16 competitions, and correlations between participation traces and competition performance, grounded in Communities of Practice.",
-      "finding": "The manuscript reports that 89.3% of forum participants are low-tier users, while higher-tier users attract more replies and show higher forum-visible teaming success (52.9% versus 32.6%). Submission count correlates with performance (rho = .435), while forum-specific discussion does not (rho = −.021).",
-      "limitations": "Observational associations do not establish causation. Forum-visible teaming is a proxy, not verified final team membership: 26 final teams included multiple forum posters. Novice subgroup estimates are imprecise. The attached manuscript is anonymous; complete authorship was subsequently confirmed by Ran Bi. Final publication metadata remains pending.",
+      "finding": "The paper reports that 89.3% of forum participants are low-tier users, while higher-tier users attract more replies and show higher forum-visible teaming success (52.9% versus 32.6%). Submission count correlates with performance (rho = .435), while forum-specific discussion does not (rho = −.021).",
+      "limitations": "Observational associations do not establish causation. Forum-visible teaming is a proxy, not verified final team membership: 26 final teams included multiple forum posters. Novice subgroup estimates are imprecise.",
       "cite_for": "Expertise disparities in open team-seeking forums, the distinction between forum-visible and realized teaming, and associations between productive engagement and competition performance.",
       "question": "Does participation in Kaggle team-seeking discussions predict competition success?",
-      "answer": "The manuscript finds a positive association between submission count and performance, but not between forum-specific discussion and performance. This is an observational result within the studied competitions.",
+      "answer": "The paper finds a positive association between submission count and performance, but not between forum-specific discussion and performance. This is an observational result within the studied competitions.",
       "related": [
         "team-forums-expertise",
         "kaggle-self-representation"
       ],
-      "provenance": "Research content checked against the author-supplied manuscript. Ran Bi confirmed acceptance to GROUP 2027 and author order: Ran Bi, Shiyao Wei, with their paper affiliations. Public publication record pending.",
+      "provenance": "Verified against the published ACM record (DOI 10.1145/3859442, Crossref and OpenAlex, checked 2026-12-20) and arXiv 2611.18983.",
       "author_affiliations": {
         "Ran Bi": "SAS Institute Inc., Cary, North Carolina, United States",
         "Shiyao Wei": "Educational Psychology and Learning Systems, Florida State University, Tallahassee, Florida, United States"
-      }
+      },
+      "volume": "11",
+      "issue": "1",
+      "pages": "1-22",
+      "doi": "10.1145/3859442",
+      "arxiv": "2611.18983",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": "Team formation is the first social gate to collaboration in online communities, yet it remains unclear whether public team-formation mechanisms broaden access to collaborators or reproduce existing hierarchies. We examine this question on Kaggle, a data science competition platform whose “Looking for a Team” (L4T) megathreads let participants publicly seek teammates for on-platform competitions. Grounded in Communities of Practice theory, we conduct two complementary studies of 18 competitions held in 2023. Study 1 analyzes the reply network among 671 megathread participants and finds that 89.3% are low-tier users, yet higher-tier users receive significantly more replies (Kruskal-Wallis H=16.46, p=.00246) and achieve higher rates of forum-visible teaming success (52.9% vs. 32.6%; χ² =10.53, p=.001), a proxy for eventual team membership. Linking megathread posters to verified team rosters from 16 competitions partially supports this proxy. Twenty-six final teams contained two or more megathread posters, indicating that megathread interaction sometimes, but not always, maps onto realized teaming. Study 2 links participation traces from 219 users to private leaderboard outcomes and finds that productive participation (submission count ρ=.435, cross-competition participation ρ=.247) is positively associated with performance, whereas megathread-specific discussion is not (ρ=-.021). The submission-performance association appears stronger in higher tiers, although the novice subgroup estimate is imprecise. Together, the findings suggest that open access to team-seeking forums does not guarantee equal participation. Visible expertise shapes who attracts attention, and engagement in the community's core practice is more strongly linked to success than discussion alone. We discuss implications for designing more equitable team formation in online collaboration environments."
     },
     {
       "id": "gas-laws-epistemic-affects",
@@ -178,13 +248,13 @@
     },
     {
       "id": "transparent-peer-review",
-      "title": "Does Discussion Matter? Interaction Dynamics in Transparent Peer Review",
+      "title": "Does Discussion Matter? Interaction Dynamics in Open Peer Review",
       "authors": [
         "Shiyao Wei",
         "Ran Bi"
       ],
-      "venue": "29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)",
-      "publication_status": "Accepted to CSCW 2026 (author reported); public paper link pending",
+      "venue": "Companion Proceedings of the 29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)",
+      "publication_status": "Published at CSCW 2026 (ACM)",
       "topics": [
         "Transparent peer review",
         "Open peer review",
@@ -196,11 +266,11 @@
       "summary": "Comparing 56 Nature Human Behaviour articles and 371 ICLR 2023 notable papers, this study examines cross-mentions in editor-mediated and discussion-based transparent peer review. It finds different interaction structures and distributions of communicative labor across editors, authors, and reviewers.",
       "summary_zh": "研究比较 NHB 的 56 篇文章和 ICLR 2023 的 371 篇 notable papers，通过跨参与者提及分析透明同行评审的互动结构，以及编辑、作者和评审者之间沟通劳动的分配。",
       "methods": "Social network analysis of cross-mentions and qualitative coding grounded in Knowledge Building theory.",
-      "finding": "The abstract reports hub-and-spoke NHB networks with zero reviewer-to-reviewer reciprocity, versus partial-mesh ICLR networks with more direct cross-referencing. Communicative functions have similar distributions, but different roles perform them.",
-      "limitations": "The author-provided abstract describes an observational comparison across two venues. Differences cannot isolate a causal effect of platform design; effect sizes and detailed statistical tests require the full manuscript.",
+      "finding": "The paper reports hub-and-spoke NHB networks with zero reviewer-to-reviewer reciprocity, versus partial-mesh ICLR networks with more direct cross-referencing. Communicative functions have similar distributions, but different roles perform them.",
+      "limitations": "An observational comparison across two venues. Differences cannot isolate a causal effect of platform design.",
       "cite_for": "Transparent peer review design, cross-mention networks, and the distribution of communicative labor in scholarly collaboration.",
       "question": "How does discussion-based transparent peer review distribute communicative labor?",
-      "answer": "In the supplied abstract, editors aggregate communicative labor at NHB, while authors and reviewers absorb that labor at ICLR. The study suggests making this work an explicit platform function.",
+      "answer": "In this study, editors aggregate communicative labor at NHB, while authors and reviewers absorb that labor at ICLR. The study suggests making this work an explicit platform function.",
       "related": [
         "reviewer-confidence-ena",
         "kaggle-self-representation"
@@ -210,26 +280,32 @@
         "H.5.3",
         "K.4.3"
       ],
-      "accepted": true,
       "year": 2026,
-      "date": "2026",
+      "date": "2026-10-10",
       "type": "conference",
-      "source": null,
-      "sources": [],
-      "provenance": "Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified."
+      "source": "https://dl.acm.org/doi/10.1145/3785651.3831562",
+      "sources": [
+        "https://dl.acm.org/doi/10.1145/3785651.3831562",
+        "https://arxiv.org/abs/2609.13181"
+      ],
+      "provenance": "Verified against the ACM DOI record (via OpenAlex, checked 2026-12-20) and arXiv 2609.13181.",
+      "pages": "448-452",
+      "doi": "10.1145/3785651.3831562",
+      "arxiv": "2609.13181",
+      "title_note": "The arXiv version (2609.13181) is titled \"Does Discussion Matter? Interaction Dynamics in Transparent Peer Review\"."
     },
     {
       "id": "reviewer-confidence-ena",
       "title": "Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR",
       "authors": [
         "Shiyao Wei",
-        "Youngning Zhao",
+        "Youning Zhao",
         "Fengjiao Tu",
         "Ran Bi",
         "Zhichun Liu"
       ],
-      "venue": "Eighth International Conference on Quantitative Ethnography (ICQE 2026)",
-      "publication_status": "Accepted to ICQE 2026 (author reported); public paper link pending",
+      "venue": "Advances in Quantitative Ethnography: ICQE 2026, Communications in Computer and Information Science (Springer)",
+      "publication_status": "Published in ICQE 2026 proceedings (Springer CCIS)",
       "topics": [
         "Epistemic cognition",
         "Epistemic network analysis",
@@ -242,7 +318,7 @@
       "summary": "An exploratory epistemic network analysis maps 198 coded segments from reviews of 7 accepted ICLR 2024 articles on responsible AI. Using the AIR framework, the study relates reviewer confidence to how epistemic aims, ideals, and reliable processes are connected.",
       "summary_zh": "这项探索性研究使用 AIR 框架与认识网络分析，分析 ICLR 2024 七篇已接收的负责任 AI 论文评审中的 198 个编码片段，考察评审信心与认识认知结构之间的关联。",
       "methods": "Epistemic network analysis of 198 coded segments from 7 accepted ICLR 2024 articles, guided by the AIR framework: aims, ideals, and reliable processes.",
-      "finding": "The supplied abstract describes improvement-oriented networks among more-confident reviewers and probe-oriented networks among less-confident reviewers, despite shared evaluative concerns.",
+      "finding": "The paper describes improvement-oriented networks among more-confident reviewers and probe-oriented networks among less-confident reviewers, despite shared evaluative concerns.",
       "limitations": "This is an exploratory case study of seven accepted responsible-AI articles. The 198 coded segments are not 198 reviewers. Associations do not establish causation or generalize to all peer review.",
       "cite_for": "Epistemic cognition in expert evaluation, AIR-informed epistemic network analysis, and reviewer-confidence associations in responsible-AI peer review.",
       "question": "How is reviewer confidence associated with epistemic cognition in peer review?",
@@ -256,16 +332,19 @@
         "J.4",
         "K.4.3"
       ],
-      "accepted": true,
       "manuscript_pages": 15,
       "figure_count": 4,
-      "conference_details": "Hiroshima, Japan; November 9–13, 2026 (author reported)",
+      "conference_details": "Hiroshima, Japan; November 9–13, 2026",
       "year": 2026,
-      "date": "2026",
+      "date": "2026-11-08",
       "type": "conference",
-      "source": null,
-      "sources": [],
-      "provenance": "Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified."
+      "source": "https://doi.org/10.1007/978-3-032-44026-6_22",
+      "sources": [
+        "https://doi.org/10.1007/978-3-032-44026-6_22"
+      ],
+      "provenance": "Verified against the Springer DOI record (Crossref and OpenAlex, checked 2026-12-20).",
+      "pages": "323-337",
+      "doi": "10.1007/978-3-032-44026-6_22"
     },
     {
       "id": "team-forums-expertise",
@@ -396,6 +475,49 @@
       ]
     },
     {
+      "id": "ai-healthcare-lingo-forecast",
+      "year": 2026,
+      "title": "Forecast Emerging AI-Enabled Healthcare Systems with the Text Mining Framework Based on Lingo Algorithm",
+      "authors": [
+        "Peng Wei Wang",
+        "Yi-Jie Wang",
+        "Wei Chong Choo",
+        "Keng Yap Ng",
+        "Ran Bi"
+      ],
+      "type": "article",
+      "venue": "International Journal of Innovation and Technology Management",
+      "volume": "23",
+      "issue": "07",
+      "article_number": "2650025",
+      "date": "2026-09-05",
+      "doi": "10.1142/S0219877026500252",
+      "source": "https://doi.org/10.1142/S0219877026500252",
+      "sources": [
+        "https://doi.org/10.1142/S0219877026500252"
+      ],
+      "topics": [
+        "Technology forecasting",
+        "Healthcare AI",
+        "Text mining",
+        "Patent analysis",
+        "LINGO clustering"
+      ],
+      "summary": "A text mining framework that jointly analyzes scientific literature and patents (2018–2022) to forecast development trends in AI-enabled healthcare diagnostics. It finds enabling technologies are mature while disease-oriented applications are early, with a 1–2 year lag from research to patents.",
+      "summary_zh": "该研究联合分析 2018–2022 年的科学文献与专利数据，用文本挖掘框架预测 AI 医疗诊断系统的发展趋势：基础技术已趋成熟，而面向具体疾病的应用仍处早期，科研产出到专利转化存在约 1–2 年滞后。",
+      "methods": "LINGO clustering with singular value decomposition and TF–IDF weighting, plus expert evaluation, to identify technology themes, lifecycle stages and a technology roadmap.",
+      "finding": "Diagnostic imaging, machine learning and IoT have reached maturity; neurological and chronic-disease applications remain in early growth; most disease domains show a 1–2 year gap between research output and patents; cancer-oriented AI diagnostics show strong growth potential.",
+      "limitations": "Trend forecasting from publication and patent text is not evidence of clinical efficacy. The data window ends in 2022.",
+      "cite_for": "Technology forecasting that combines literature and patent text, and the science-to-commercialization gap in AI healthcare diagnostics.",
+      "question": "Which AI healthcare diagnostic technologies are mature, and which are still emerging?",
+      "answer": "Using literature and patent text from 2018–2022, the study finds enabling technologies (imaging, machine learning, IoT) mature while disease-specific applications lag, with a 1–2 year research-to-patent delay.",
+      "related": [
+        "healthcare-bert"
+      ],
+      "provenance": "Bibliographic record and abstract verified via Crossref and OpenAlex (ORCID-linked to Ran Bi), checked 2026-12-20.",
+      "abstract": "This study establishes an integrated text mining framework to forecast developmental trends and structural mismatches in artificial intelligence (AI)-enabled healthcare diagnostic systems by jointly analyzing scientific literature and patent data from 2018 to 2022. We employ the LINGO clustering algorithm combined with singular value decomposition (SVD), TF–IDF weighting, and expert evaluation to identify technological themes, map lifecycle stages, and construct a systematic technology roadmap. Results reveal that enabling technologies including diagnostic imaging, machine learning, and the Internet of Things (IoT) have reached maturity, while disease-oriented applications such as neurological disorders and chronic diseases remain in early growth phases, demonstrating a clear structural asymmetry between technological maturity and clinical readiness. A notable temporal lag between scientific research output and patent commercialization is observed, with a 1–2 year gap in most disease-related domains. Notably, cancer-oriented AI diagnostics exhibit strong growth potential and high investment value. Meanwhile, ethical, legal, and data security constraints are increasingly prominent and may restrict large-scale deployment. Distinct from single-source analyses, this work innovatively integrates literature and patents within a unified forecasting paradigm, reveals the divergence between foundational technologies and clinical translation, and provides a mechanism-level interpretation for the science-commercialization gap. This study offers theoretical and practical insights for understanding evolutionary pathways, bridging application gaps, and guiding investment and policy decisions in AI-driven healthcare diagnostics."
+    },
+    {
       "id": "healthcare-bert",
       "year": 2025,
       "title": "Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model",
@@ -431,7 +553,8 @@
         "https://www.nature.com/articles/s41598-025-91622-8"
       ],
       "related": [
-        "ai-painting-dynamic-topics"
+        "ai-painting-dynamic-topics",
+        "ai-healthcare-lingo-forecast"
       ]
     },
     {

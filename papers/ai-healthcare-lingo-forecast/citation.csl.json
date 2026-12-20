@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ai-healthcare-lingo-forecast",
+    "type": "article-journal",
+    "title": "Forecast Emerging AI-Enabled Healthcare Systems with the Text Mining Framework Based on Lingo Algorithm",
+    "author": [
+      {
+        "given": "Peng Wei",
+        "family": "Wang"
+      },
+      {
+        "given": "Yi-Jie",
+        "family": "Wang"
+      },
+      {
+        "given": "Wei Chong",
+        "family": "Choo"
+      },
+      {
+        "given": "Keng Yap",
+        "family": "Ng"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "International Journal of Innovation and Technology Management",
+    "URL": "https://doi.org/10.1142/S0219877026500252",
+    "DOI": "10.1142/S0219877026500252",
+    "volume": "23",
+    "issue": "07",
+    "article-number": "2650025"
+  }
+]

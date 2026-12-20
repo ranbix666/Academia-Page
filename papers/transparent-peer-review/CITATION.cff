@@ -1,9 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite the scholarly work described in this record."
 type: article
-title: "Does Discussion Matter? Interaction Dynamics in Transparent Peer Review"
+title: "Does Discussion Matter? Interaction Dynamics in Open Peer Review"
 authors:
   - family-names: "Wei"
     given-names: "Shiyao"
   - family-names: "Bi"
     given-names: "Ran"
+url: "https://dl.acm.org/doi/10.1145/3785651.3831562"
+doi: "10.1145/3785651.3831562"
+date-released: "2026-10-10"
