@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Modeling the Dynamic Interplay of Students' Empathic Responses and Problem Solving During Interaction with a Role-Playing AI Agent"
+authors:
+  - family-names: "Shi"
+    given-names: "Hui"
+  - family-names: "Lu"
+    given-names: "Yun"
+  - family-names: "Wang"
+    given-names: "Peiyu"
+  - family-names: "Zhao"
+    given-names: "Xinyue"
+  - family-names: "Bi"
+    given-names: "Ran"
+  - family-names: "Luo"
+    given-names: "Heng"
+url: "https://arxiv.org/abs/2612.16227"
+date-released: "2026-12-10"

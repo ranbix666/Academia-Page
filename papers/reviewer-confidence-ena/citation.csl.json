@@ -9,7 +9,7 @@
         "family": "Wei"
       },
       {
-        "given": "Youngning",
+        "given": "Youning",
         "family": "Zhao"
       },
       {
@@ -32,7 +32,10 @@
         ]
       ]
     },
-    "container-title": "Eighth International Conference on Quantitative Ethnography (ICQE 2026)",
-    "note": "Accepted to ICQE 2026 (author reported); public paper link pending"
+    "container-title": "Advances in Quantitative Ethnography: ICQE 2026, Communications in Computer and Information Science (Springer)",
+    "URL": "https://doi.org/10.1007/978-3-032-44026-6_22",
+    "DOI": "10.1007/978-3-032-44026-6_22",
+    "page": "323-337",
+    "note": "Published in ICQE 2026 proceedings (Springer CCIS)"
   }
 ]

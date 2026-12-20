@@ -29,16 +29,15 @@
   {
     "id": "kaggle-expert-novice-group",
     "title": "Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle",
-    "type": "conference",
-    "year": 2027,
+    "type": "article",
+    "year": 2026,
     "authors": [
       "Ran Bi",
       "Shiyao Wei"
     ],
-    "source": null,
-    "publication_status": "Accepted to GROUP 2027 (author notification); final publication metadata pending",
-    "provenance": "Research content checked against the author-supplied manuscript. Ran Bi confirmed acceptance to GROUP 2027 and author order: Ran Bi, Shiyao Wei, with their paper affiliations. Public publication record pending.",
-    "status": "Accepted to GROUP 2027 (author notification); final publication metadata pending",
+    "source": "https://doi.org/10.1145/3859442",
+    "provenance": "Verified against the published ACM record (DOI 10.1145/3859442, Crossref and OpenAlex, checked 2026-12-20) and arXiv 2611.18983.",
+    "status": "Published in PACM HCI 11(1), GROUP 2027 issue (open access)",
     "author_affiliations": {
       "Ran Bi": "SAS Institute Inc., Cary, North Carolina, United States",
       "Shiyao Wei": "Educational Psychology and Learning Systems, Florida State University, Tallahassee, Florida, United States"
@@ -61,16 +60,16 @@
   },
   {
     "id": "transparent-peer-review",
-    "title": "Does Discussion Matter? Interaction Dynamics in Transparent Peer Review",
+    "title": "Does Discussion Matter? Interaction Dynamics in Open Peer Review",
     "type": "conference",
     "year": 2026,
     "authors": [
       "Shiyao Wei",
       "Ran Bi"
     ],
-    "source": null,
-    "status": "Accepted to CSCW 2026 (author reported); public paper link pending",
-    "provenance": "Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified."
+    "source": "https://dl.acm.org/doi/10.1145/3785651.3831562",
+    "status": "Published at CSCW 2026 (ACM)",
+    "provenance": "Verified against the ACM DOI record (via OpenAlex, checked 2026-12-20) and arXiv 2609.13181."
   },
   {
     "id": "reviewer-confidence-ena",
@@ -79,14 +78,14 @@
     "year": 2026,
     "authors": [
       "Shiyao Wei",
-      "Youngning Zhao",
+      "Youning Zhao",
       "Fengjiao Tu",
       "Ran Bi",
       "Zhichun Liu"
     ],
-    "source": null,
-    "status": "Accepted to ICQE 2026 (author reported); public paper link pending",
-    "provenance": "Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified."
+    "source": "https://doi.org/10.1007/978-3-032-44026-6_22",
+    "status": "Published in ICQE 2026 proceedings (Springer CCIS)",
+    "provenance": "Verified against the Springer DOI record (Crossref and OpenAlex, checked 2026-12-20)."
   },
   {
     "id": "team-forums-expertise",
@@ -134,6 +133,21 @@
       "Shiyao Wei"
     ],
     "source": "https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html",
+    "status": "source-checked summary"
+  },
+  {
+    "id": "ai-healthcare-lingo-forecast",
+    "title": "Forecast Emerging AI-Enabled Healthcare Systems with the Text Mining Framework Based on Lingo Algorithm",
+    "type": "article",
+    "year": 2026,
+    "authors": [
+      "Peng Wei Wang",
+      "Yi-Jie Wang",
+      "Wei Chong Choo",
+      "Keng Yap Ng",
+      "Ran Bi"
+    ],
+    "source": "https://doi.org/10.1142/S0219877026500252",
     "status": "source-checked summary"
   },
   {

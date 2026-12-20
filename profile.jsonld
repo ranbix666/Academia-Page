@@ -8,9 +8,16 @@
       "description": "I am a research statistician and software developer working on time series forecasting, statistical computing, educational data mining, and human-AI interaction. My forecasting work spans outlier detection, weekly COVID-19 forecasting, and topic modeling of forecasting research. I also use natural language processing and network analysis to study learning, collaboration, and how AI can support students’ reasoning.",
       "url": "https://ranbix666.github.io/Academia-Page/index.html",
       "sameAs": [
+        "https://orcid.org/0000-0001-5183-4601",
         "https://scholar.google.com/citations?user=H1_5fvsAAAAJ&hl=en",
         "https://github.com/ranbix666"
       ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0000-0001-5183-4601",
+        "url": "https://orcid.org/0000-0001-5183-4601"
+      },
       "knowsAbout": [
         "time series forecasting",
         "statistical modeling",

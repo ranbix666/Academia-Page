@@ -1,6 +1,6 @@
 # Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR
 
-Shiyao Wei, Youngning Zhao, Fengjiao Tu, Ran Bi, Zhichun Liu (2026). Eighth International Conference on Quantitative Ethnography (ICQE 2026).
+Shiyao Wei, Youning Zhao, Fengjiao Tu, Ran Bi, Zhichun Liu (2026). Advances in Quantitative Ethnography: ICQE 2026, Communications in Computer and Information Science (Springer).
 
 ## Summary
 
@@ -24,25 +24,27 @@ Epistemic cognition in expert evaluation, AIR-informed epistemic network analysi
 
 ## Sources
 
-
+- https://doi.org/10.1007/978-3-032-44026-6_22
 
 ## BibTeX
 
 ```bibtex
 @inproceedings{reviewer-confidence-ena,
   title = {Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR},
-  author = {Shiyao Wei and Youngning Zhao and Fengjiao Tu and Ran Bi and Zhichun Liu},
+  author = {Shiyao Wei and Youning Zhao and Fengjiao Tu and Ran Bi and Zhichun Liu},
   year = {2026},
-  note = {Accepted to ICQE 2026 (author reported); public paper link pending},
-  booktitle = {Eighth International Conference on Quantitative Ethnography (ICQE 2026)}
+  url = {https://doi.org/10.1007/978-3-032-44026-6_22},
+  note = {Published in ICQE 2026 proceedings (Springer CCIS)},
+  booktitle = {Advances in Quantitative Ethnography: ICQE 2026, Communications in Computer and Information Science (Springer)},
+  doi = {10.1007/978-3-032-44026-6_22}
 }
 ```
 
 ## Publication status and provenance
 
-Accepted to ICQE 2026 (author reported); public paper link pending
+Published in ICQE 2026 proceedings (Springer CCIS)
 
-Bibliographic information and any abstract supplied by Ran Bi; public paper record not independently verified.
+Verified against the Springer DOI record (Crossref and OpenAlex, checked 2026-12-20).
 
 ## Author-provided abstract
 

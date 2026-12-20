@@ -1,7 +1,7 @@
 [
   {
     "id": "kaggle-expert-novice-group",
-    "type": "paper-conference",
+    "type": "article-journal",
     "title": "Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle",
     "author": [
       {
@@ -16,11 +16,16 @@
     "issued": {
       "date-parts": [
         [
-          2027
+          2026
         ]
       ]
     },
-    "container-title": "GROUP 2027",
-    "note": "Accepted to GROUP 2027 (author notification); final publication metadata pending"
+    "container-title": "Proceedings of the ACM on Human-Computer Interaction",
+    "URL": "https://doi.org/10.1145/3859442",
+    "DOI": "10.1145/3859442",
+    "volume": "11",
+    "issue": "1",
+    "page": "1-22",
+    "note": "Published in PACM HCI 11(1), GROUP 2027 issue (open access)"
   }
 ]

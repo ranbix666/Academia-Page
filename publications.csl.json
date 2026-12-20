@@ -29,6 +29,47 @@
     "DOI": "10.48550/arXiv.2605.05598"
   },
   {
+    "id": "empathic-responses-role-playing-agent",
+    "type": "report",
+    "title": "Modeling the Dynamic Interplay of Students' Empathic Responses and Problem Solving During Interaction with a Role-Playing AI Agent",
+    "author": [
+      {
+        "given": "Hui",
+        "family": "Shi"
+      },
+      {
+        "given": "Yun",
+        "family": "Lu"
+      },
+      {
+        "given": "Peiyu",
+        "family": "Wang"
+      },
+      {
+        "given": "Xinyue",
+        "family": "Zhao"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Heng",
+        "family": "Luo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "URL": "https://arxiv.org/abs/2612.16227",
+    "note": "Preprint (arXiv); not peer reviewed"
+  },
+  {
     "id": "digital-distraction",
     "type": "article-journal",
     "title": "Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches",
@@ -66,7 +107,7 @@
   },
   {
     "id": "kaggle-expert-novice-group",
-    "type": "paper-conference",
+    "type": "article-journal",
     "title": "Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle",
     "author": [
       {
@@ -81,12 +122,17 @@
     "issued": {
       "date-parts": [
         [
-          2027
+          2026
         ]
       ]
     },
-    "container-title": "GROUP 2027",
-    "note": "Accepted to GROUP 2027 (author notification); final publication metadata pending"
+    "container-title": "Proceedings of the ACM on Human-Computer Interaction",
+    "URL": "https://doi.org/10.1145/3859442",
+    "DOI": "10.1145/3859442",
+    "volume": "11",
+    "issue": "1",
+    "page": "1-22",
+    "note": "Published in PACM HCI 11(1), GROUP 2027 issue (open access)"
   },
   {
     "id": "gas-laws-epistemic-affects",
@@ -124,7 +170,7 @@
   {
     "id": "transparent-peer-review",
     "type": "paper-conference",
-    "title": "Does Discussion Matter? Interaction Dynamics in Transparent Peer Review",
+    "title": "Does Discussion Matter? Interaction Dynamics in Open Peer Review",
     "author": [
       {
         "given": "Shiyao",
@@ -142,8 +188,11 @@
         ]
       ]
     },
-    "container-title": "29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)",
-    "note": "Accepted to CSCW 2026 (author reported); public paper link pending"
+    "container-title": "Companion Proceedings of the 29th ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW 2026)",
+    "URL": "https://dl.acm.org/doi/10.1145/3785651.3831562",
+    "DOI": "10.1145/3785651.3831562",
+    "page": "448-452",
+    "note": "Published at CSCW 2026 (ACM)"
   },
   {
     "id": "reviewer-confidence-ena",
@@ -155,7 +204,7 @@
         "family": "Wei"
       },
       {
-        "given": "Youngning",
+        "given": "Youning",
         "family": "Zhao"
       },
       {
@@ -178,8 +227,11 @@
         ]
       ]
     },
-    "container-title": "Eighth International Conference on Quantitative Ethnography (ICQE 2026)",
-    "note": "Accepted to ICQE 2026 (author reported); public paper link pending"
+    "container-title": "Advances in Quantitative Ethnography: ICQE 2026, Communications in Computer and Information Science (Springer)",
+    "URL": "https://doi.org/10.1007/978-3-032-44026-6_22",
+    "DOI": "10.1007/978-3-032-44026-6_22",
+    "page": "323-337",
+    "note": "Published in ICQE 2026 proceedings (Springer CCIS)"
   },
   {
     "id": "team-forums-expertise",
@@ -276,6 +328,46 @@
     },
     "container-title": "16th International Conference on Educational Data Mining (EDM 2023), Posters",
     "URL": "https://educationaldatamining.org/EDM2023/proceedings/2023.EDM-posters.46/index.html"
+  },
+  {
+    "id": "ai-healthcare-lingo-forecast",
+    "type": "article-journal",
+    "title": "Forecast Emerging AI-Enabled Healthcare Systems with the Text Mining Framework Based on Lingo Algorithm",
+    "author": [
+      {
+        "given": "Peng Wei",
+        "family": "Wang"
+      },
+      {
+        "given": "Yi-Jie",
+        "family": "Wang"
+      },
+      {
+        "given": "Wei Chong",
+        "family": "Choo"
+      },
+      {
+        "given": "Keng Yap",
+        "family": "Ng"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "International Journal of Innovation and Technology Management",
+    "URL": "https://doi.org/10.1142/S0219877026500252",
+    "DOI": "10.1142/S0219877026500252",
+    "volume": "23",
+    "issue": "07",
+    "article-number": "2650025"
   },
   {
     "id": "healthcare-bert",

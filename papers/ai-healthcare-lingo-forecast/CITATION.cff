@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the scholarly work described in this record."
+type: article
+title: "Forecast Emerging AI-Enabled Healthcare Systems with the Text Mining Framework Based on Lingo Algorithm"
+authors:
+  - family-names: "Wang"
+    given-names: "Peng Wei"
+  - family-names: "Wang"
+    given-names: "Yi-Jie"
+  - family-names: "Choo"
+    given-names: "Wei Chong"
+  - family-names: "Ng"
+    given-names: "Keng Yap"
+  - family-names: "Bi"
+    given-names: "Ran"
+url: "https://doi.org/10.1142/S0219877026500252"
+doi: "10.1142/S0219877026500252"
+date-released: "2026-09-05"

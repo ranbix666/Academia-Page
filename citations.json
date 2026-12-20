@@ -1,0 +1,1894 @@
+{
+  "as_of": "2026-12-03",
+  "sources": {
+    "papers": "Hub records (Scholar profile captured 2026-09-06, plus author-supplied works)",
+    "citations": "OpenAlex (CC0)",
+    "map": "Natural Earth (public domain)",
+    "method": "Adapted from CiteStory by Fei Sun (MIT License), https://github.com/FeiSun/CiteStory"
+  },
+  "home": {
+    "name": "Cary",
+    "region": "North Carolina",
+    "country": "US",
+    "lat": 35.79154,
+    "lon": -78.78112,
+    "institution": "SAS Institute (United States)"
+  },
+  "totals": {
+    "citing_papers": 40,
+    "placed": 38,
+    "unplaced": 2,
+    "undated": 0,
+    "cities": 55,
+    "countries_and_regions": 22,
+    "institutions": 78,
+    "self_citations": 1,
+    "coauthor_citations": 2,
+    "median_km": 12108
+  },
+  "per_year": {
+    "2017": 1,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 1,
+    "2025": 13,
+    "2026": 25
+  },
+  "takeoff_year": 2024,
+  "papers": [
+    {
+      "id": "prober-ai",
+      "title": "Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing Development",
+      "year": 2026,
+      "scholar_citations": null,
+      "openalex_works": [
+        "W7160604085"
+      ],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "digital-distraction",
+      "title": "Decreasing Digital Distraction in College Students: Associated Online Learning Strategies Identified by Unsupervised Data Mining Approaches",
+      "year": 2026,
+      "scholar_citations": null,
+      "openalex_works": [
+        "W7135051311"
+      ],
+      "citing_papers": 2,
+      "cities": 2,
+      "countries": {
+        "PH": 1,
+        "SK": 1
+      },
+      "continents": {
+        "Asia": 1,
+        "Europe": 1
+      }
+    },
+    {
+      "id": "kaggle-expert-novice-group",
+      "title": "Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle",
+      "year": 2027,
+      "scholar_citations": null,
+      "openalex_works": [
+        "W7235586003"
+      ],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "gas-laws-epistemic-affects",
+      "title": "“I was so confused about the gases unit until now”: Mapping the Dynamics of Epistemic Affects and Cognitive Processing in Learning Gas Laws on YouTube",
+      "year": 2026,
+      "scholar_citations": null,
+      "openalex_works": [
+        "W7214052475"
+      ],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "transparent-peer-review",
+      "title": "Does Discussion Matter? Interaction Dynamics in Transparent Peer Review",
+      "year": 2026,
+      "scholar_citations": null,
+      "openalex_works": [
+        "W7213286297"
+      ],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "reviewer-confidence-ena",
+      "title": "Reviewers' Confidence and Epistemic Cognition in Peer Review: An Exploratory Epistemic Network Analysis Case Study of ICLR",
+      "year": 2026,
+      "scholar_citations": null,
+      "openalex_works": [
+        "W7225456552"
+      ],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "team-forums-expertise",
+      "title": "Who Benefits from Looking-for-Team Forums? Examining Expert-Novice Differences in Online Team Formation",
+      "year": 2026,
+      "scholar_citations": null,
+      "openalex_works": [
+        "W7166533587"
+      ],
+      "citing_papers": 1,
+      "cities": 2,
+      "countries": {
+        "US": 1
+      },
+      "continents": {
+        "North America": 1
+      }
+    },
+    {
+      "id": "ai-painting-dynamic-topics",
+      "title": "Uncovering the Evolution of Topics about AI Painting: Dynamic Topic Modeling of 180k Discourse Data in an Online Community",
+      "year": 2024,
+      "scholar_citations": 4,
+      "openalex_works": [],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "kaggle-self-representation",
+      "title": "Social Network and Self-representation in Megathread: Group Formation in a Data Science Crowdsourcing Community",
+      "year": 2024,
+      "scholar_citations": 1,
+      "openalex_works": [],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "ai-painting-lda",
+      "title": "Exploring the Implementation of NLP Topic Modeling for Understanding the Dynamics of Informal Learning in an AI Painting Community",
+      "year": 2023,
+      "scholar_citations": 5,
+      "openalex_works": [],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "healthcare-bert",
+      "title": "Evolution of AI enabled healthcare systems using textual data with a pretrained BERT deep learning model",
+      "year": 2025,
+      "scholar_citations": 28,
+      "openalex_works": [
+        "W4408147640"
+      ],
+      "citing_papers": 28,
+      "cities": 43,
+      "countries": {
+        "BA": 1,
+        "BE": 1,
+        "BH": 1,
+        "CN": 5,
+        "DE": 1,
+        "EC": 1,
+        "ID": 2,
+        "IN": 12,
+        "JO": 1,
+        "KR": 2,
+        "MY": 1,
+        "OM": 1,
+        "PT": 1,
+        "RO": 1,
+        "RU": 1,
+        "SE": 1,
+        "US": 2
+      },
+      "continents": {
+        "Asia": 22,
+        "Europe": 5,
+        "North America": 2,
+        "South America": 1
+      }
+    },
+    {
+      "id": "swinunecct",
+      "title": "SwinUNeCCt: bidirectional hash-based agent transformer for cervical cancer MRI image multi-task learning",
+      "year": 2024,
+      "scholar_citations": 5,
+      "openalex_works": [
+        "W4403560288"
+      ],
+      "citing_papers": 8,
+      "cities": 11,
+      "countries": {
+        "CL": 1,
+        "CN": 4,
+        "IE": 1,
+        "IN": 2,
+        "MY": 2,
+        "SD": 1
+      },
+      "continents": {
+        "Africa": 1,
+        "Asia": 7,
+        "Europe": 1,
+        "South America": 1
+      }
+    },
+    {
+      "id": "mk-pad",
+      "title": "MK-pad: a Mouse+Keyboard input technique for distance interaction through a mobile tablet device",
+      "year": 2013,
+      "scholar_citations": 1,
+      "openalex_works": [
+        "W2010396148"
+      ],
+      "citing_papers": 1,
+      "cities": 1,
+      "countries": {
+        "CN": 1
+      },
+      "continents": {
+        "Asia": 1
+      }
+    },
+    {
+      "id": "hierarchical-modeling-patent",
+      "title": "Hierarchical modeling node for visual forecasting",
+      "year": 2025,
+      "scholar_citations": null,
+      "openalex_works": [],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    },
+    {
+      "id": "advection-diffusion-thesis",
+      "title": "Numerical Approaches for Advection-Diffusion Equations Without and with an Interface",
+      "year": 2020,
+      "scholar_citations": null,
+      "openalex_works": [
+        "W3200519207"
+      ],
+      "citing_papers": 0,
+      "cities": 0,
+      "countries": {},
+      "continents": {}
+    }
+  ],
+  "cities": [
+    {
+      "name": "Chennai",
+      "region": "Tamil Nadu",
+      "country": "IN",
+      "lat": 13.08784,
+      "lon": 80.27847,
+      "citing_papers": 3,
+      "km_from_home": 14151,
+      "first_year": 2026,
+      "institutions": [
+        "Rajalakshmi Engineering College",
+        "SRM Institute of Science and Technology",
+        "Saveetha University",
+        "St. Joseph’s College of Engineering"
+      ]
+    },
+    {
+      "name": "Shanghai",
+      "region": "Shanghai",
+      "country": "CN",
+      "lat": 31.22222,
+      "lon": 121.45806,
+      "citing_papers": 3,
+      "km_from_home": 12270,
+      "first_year": 2026,
+      "institutions": [
+        "Shanghai Normal University",
+        "United Imaging Healthcare (China)",
+        "United Imaging Intelligence (China)"
+      ]
+    },
+    {
+      "name": "Wuhan",
+      "region": "Hubei",
+      "country": "CN",
+      "lat": 30.58333,
+      "lon": 114.26667,
+      "citing_papers": 3,
+      "km_from_home": 12510,
+      "first_year": 2025,
+      "institutions": [
+        "Hubei Provincial Hospital of Traditional Chinese Medicine",
+        "Hubei University of Chinese Medicine",
+        "South Central Minzu University",
+        "Wuhan Institute of Technology",
+        "Wuhan Technology and Business University"
+      ]
+    },
+    {
+      "name": "Bhubaneswar",
+      "region": "Odisha",
+      "country": "IN",
+      "lat": 20.272409439086914,
+      "lon": 85.83384704589844,
+      "citing_papers": 2,
+      "km_from_home": 13574,
+      "first_year": 2026,
+      "institutions": [
+        "KIIT University",
+        "XIM University"
+      ]
+    },
+    {
+      "name": "Coimbatore",
+      "region": "Tamil Nadu",
+      "country": "IN",
+      "lat": 11.00555,
+      "lon": 76.96612,
+      "citing_papers": 2,
+      "km_from_home": 14222,
+      "first_year": 2025,
+      "institutions": [
+        "Amrita Vishwa Vidyapeetham"
+      ]
+    },
+    {
+      "name": "Kolkata",
+      "region": "West Bengal",
+      "country": "IN",
+      "lat": 22.56263,
+      "lon": 88.36304,
+      "citing_papers": 2,
+      "km_from_home": 13387,
+      "first_year": 2026,
+      "institutions": [
+        "Maulana Abul Kalam Azad University of Technology, West Bengal",
+        "RCC Institute of Information Technology"
+      ]
+    },
+    {
+      "name": "New Delhi",
+      "region": "Delhi",
+      "country": "IN",
+      "lat": 28.637250900268555,
+      "lon": 77.23661041259766,
+      "citing_papers": 2,
+      "km_from_home": 12423,
+      "first_year": 2025,
+      "institutions": [
+        "All India Institute of Medical Sciences",
+        "Maulana Azad Medical College"
+      ]
+    },
+    {
+      "name": "Seri Kembangan",
+      "region": "Selangor",
+      "country": "MY",
+      "lat": 3.03333,
+      "lon": 101.71667,
+      "citing_papers": 2,
+      "km_from_home": 15698,
+      "first_year": 2024,
+      "institutions": [
+        "Universiti Putra Malaysia"
+      ]
+    },
+    {
+      "name": "Amritsar",
+      "region": "Punjab",
+      "country": "IN",
+      "lat": 31.62234,
+      "lon": 74.87534,
+      "citing_papers": 1,
+      "km_from_home": 12031,
+      "first_year": 2026,
+      "institutions": [
+        "Guru Nanak Dev University"
+      ]
+    },
+    {
+      "name": "Badung Regency",
+      "region": "Bali",
+      "country": "ID",
+      "lat": -8.56667,
+      "lon": 115.2,
+      "citing_papers": 1,
+      "km_from_home": 16672,
+      "first_year": 2025,
+      "institutions": [
+        "Politeknik Pariwisata Bali"
+      ]
+    },
+    {
+      "name": "Beijing",
+      "region": "Beijing",
+      "country": "CN",
+      "lat": 39.9075,
+      "lon": 116.39723,
+      "citing_papers": 1,
+      "km_from_home": 11455,
+      "first_year": 2017,
+      "institutions": [
+        "Tsinghua University"
+      ]
+    },
+    {
+      "name": "Bhopal",
+      "region": "Madhya Pradesh",
+      "country": "IN",
+      "lat": 23.25469,
+      "lon": 77.40289,
+      "citing_papers": 1,
+      "km_from_home": 12988,
+      "first_year": 2025,
+      "institutions": [
+        "Barkatullah University"
+      ]
+    },
+    {
+      "name": "Brussels",
+      "region": "Brussels Capital",
+      "country": "BE",
+      "lat": 50.85045,
+      "lon": 4.34878,
+      "citing_papers": 1,
+      "km_from_home": 6562,
+      "first_year": 2025,
+      "institutions": [
+        "Cliniques Universitaires Saint-Luc"
+      ]
+    },
+    {
+      "name": "Bucharest",
+      "region": "București",
+      "country": "RO",
+      "lat": 44.43225,
+      "lon": 26.10626,
+      "citing_papers": 1,
+      "km_from_home": 8328,
+      "first_year": 2025,
+      "institutions": [
+        "Institutul Oncologic Bucuresti",
+        "University of Bucharest"
+      ]
+    },
+    {
+      "name": "Buraimi",
+      "region": "Al Buraimi",
+      "country": "OM",
+      "lat": 24.23516273498535,
+      "lon": 55.89117431640625,
+      "citing_papers": 1,
+      "km_from_home": 11815,
+      "first_year": 2025,
+      "institutions": [
+        "University of Buraimi"
+      ]
+    },
+    {
+      "name": "Cary",
+      "region": "North Carolina",
+      "country": "US",
+      "lat": 35.79154,
+      "lon": -78.78112,
+      "citing_papers": 1,
+      "km_from_home": 0,
+      "first_year": 2026,
+      "institutions": [
+        "SAS Institute (United States)"
+      ]
+    },
+    {
+      "name": "Coimbra",
+      "region": "Coimbra",
+      "country": "PT",
+      "lat": 40.20564,
+      "lon": -8.41955,
+      "citing_papers": 1,
+      "km_from_home": 6021,
+      "first_year": 2026,
+      "institutions": [
+        "Centro de Inovação em Biomedicina e Biotecnologia",
+        "Centro de Neurociências e Biologia Celular",
+        "Incubadora Associação para o Desenvolvimento de Actividades de Incubação de Ideias e Empresas",
+        "University of Coimbra"
+      ]
+    },
+    {
+      "name": "Concepción",
+      "region": "Biobio",
+      "country": "CL",
+      "lat": -36.82699,
+      "lon": -73.04977,
+      "citing_papers": 1,
+      "km_from_home": 8096,
+      "first_year": 2026,
+      "institutions": [
+        "Universidad Católica de la Santísima Concepción"
+      ]
+    },
+    {
+      "name": "Dalian",
+      "region": "Liaoning",
+      "country": "CN",
+      "lat": 38.9122200012207,
+      "lon": 121.60221862792969,
+      "citing_papers": 1,
+      "km_from_home": 11449,
+      "first_year": 2026,
+      "institutions": [
+        "Dalian University of Technology"
+      ]
+    },
+    {
+      "name": "Dehradun",
+      "region": "Uttarakhand",
+      "country": "IN",
+      "lat": 30.324430465698242,
+      "lon": 78.03392028808594,
+      "citing_papers": 1,
+      "km_from_home": 12274,
+      "first_year": 2026,
+      "institutions": [
+        "Graphic Era University"
+      ]
+    },
+    {
+      "name": "Dharwad",
+      "region": "Karnataka",
+      "country": "IN",
+      "lat": 15.460049629211426,
+      "lon": 75.00778198242188,
+      "citing_papers": 1,
+      "km_from_home": 13684,
+      "first_year": 2026,
+      "institutions": [
+        "Indian Institute of Information Technology Dharwad"
+      ]
+    },
+    {
+      "name": "Dublin",
+      "region": "Leinster",
+      "country": "IE",
+      "lat": 53.33306,
+      "lon": -6.24889,
+      "citing_papers": 1,
+      "km_from_home": 5791,
+      "first_year": 2026,
+      "institutions": [
+        "University College Dublin"
+      ]
+    },
+    {
+      "name": "Durgapur",
+      "region": "West Bengal",
+      "country": "IN",
+      "lat": 23.51582908630371,
+      "lon": 87.3080062866211,
+      "citing_papers": 1,
+      "km_from_home": 13260,
+      "first_year": 2026,
+      "institutions": [
+        "National Institute of Technology Durgapur"
+      ]
+    },
+    {
+      "name": "Erode",
+      "region": "Tamil Nadu",
+      "country": "IN",
+      "lat": 11.34,
+      "lon": 77.55,
+      "citing_papers": 1,
+      "km_from_home": 14215,
+      "first_year": 2025,
+      "institutions": [
+        "Velalar College of Engineering and Technology"
+      ]
+    },
+    {
+      "name": "Gandhinagar",
+      "region": "Gujarat",
+      "country": "IN",
+      "lat": 23.21667,
+      "lon": 72.68333,
+      "citing_papers": 1,
+      "km_from_home": 12800,
+      "first_year": 2026,
+      "institutions": [
+        "Pandit Deendayal Energy University"
+      ]
+    },
+    {
+      "name": "Ghaziabad",
+      "region": "Uttar Pradesh",
+      "country": "IN",
+      "lat": 28.69537,
+      "lon": 77.45819,
+      "citing_papers": 1,
+      "km_from_home": 12425,
+      "first_year": 2025,
+      "institutions": [
+        "CHRIST (Deemed to be) University, Delhi NCR"
+      ]
+    },
+    {
+      "name": "Guiyang",
+      "region": "Guizhou",
+      "country": "CN",
+      "lat": 26.583330154418945,
+      "lon": 106.71666717529297,
+      "citing_papers": 1,
+      "km_from_home": 13055,
+      "first_year": 2026,
+      "institutions": [
+        "Guizhou Normal University",
+        "Guizhou University of Finance and Economics"
+      ]
+    },
+    {
+      "name": "Jakarta",
+      "region": "Jakarta",
+      "country": "ID",
+      "lat": -6.21462,
+      "lon": 106.84513,
+      "citing_papers": 1,
+      "km_from_home": 16677,
+      "first_year": 2026,
+      "institutions": [
+        "Universitas Esa Unggul"
+      ]
+    },
+    {
+      "name": "Kiel",
+      "region": "Schleswig-Holstein",
+      "country": "DE",
+      "lat": 54.32133,
+      "lon": 10.13489,
+      "citing_papers": 1,
+      "km_from_home": 6789,
+      "first_year": 2026,
+      "institutions": [
+        "Christian-Albrechts-Universität zu Kiel"
+      ]
+    },
+    {
+      "name": "Linköping",
+      "region": "Östergötland",
+      "country": "SE",
+      "lat": 58.41086,
+      "lon": 15.62157,
+      "citing_papers": 1,
+      "km_from_home": 6922,
+      "first_year": 2026,
+      "institutions": [
+        "Linköping University"
+      ]
+    },
+    {
+      "name": "Lisbon",
+      "region": "Lisbon",
+      "country": "PT",
+      "lat": 38.72509,
+      "lon": -9.1498,
+      "citing_papers": 1,
+      "km_from_home": 6018,
+      "first_year": 2026,
+      "institutions": [
+        "Institute for Bioengineering and Biosciences",
+        "Instituto Superior Técnico",
+        "Instituto de Telecomunicações",
+        "University of Lisbon"
+      ]
+    },
+    {
+      "name": "Long Beach",
+      "region": "California",
+      "country": "US",
+      "lat": 33.76696,
+      "lon": -118.18923,
+      "citing_papers": 1,
+      "km_from_home": 3582,
+      "first_year": 2025,
+      "institutions": [
+        "California State University System"
+      ]
+    },
+    {
+      "name": "Malacca",
+      "region": "Melaka",
+      "country": "MY",
+      "lat": 2.196,
+      "lon": 102.2405,
+      "citing_papers": 1,
+      "km_from_home": 15790,
+      "first_year": 2025,
+      "institutions": [
+        "Multimedia University"
+      ]
+    },
+    {
+      "name": "Maramag",
+      "region": "Northern Mindanao",
+      "country": "PH",
+      "lat": 7.859118938446045,
+      "lon": 125.05010223388672,
+      "citing_papers": 1,
+      "km_from_home": 14558,
+      "first_year": 2026,
+      "institutions": [
+        "Central Mindanao University"
+      ]
+    },
+    {
+      "name": "Moscow",
+      "region": "Moscow",
+      "country": "RU",
+      "lat": 55.75204,
+      "lon": 37.61781,
+      "citing_papers": 1,
+      "km_from_home": 8196,
+      "first_year": 2025,
+      "institutions": [
+        "Plekhanov Russian University of Economics",
+        "Russian Academy of Sciences"
+      ]
+    },
+    {
+      "name": "Mumbai",
+      "region": "Maharashtra",
+      "country": "IN",
+      "lat": 19.07283,
+      "lon": 72.88261,
+      "citing_papers": 1,
+      "km_from_home": 13224,
+      "first_year": 2025,
+      "institutions": [
+        "ATLAS SkillTech University"
+      ]
+    },
+    {
+      "name": "New York",
+      "region": "New York",
+      "country": "US",
+      "lat": 40.71427,
+      "lon": -74.00597,
+      "citing_papers": 1,
+      "km_from_home": 688,
+      "first_year": 2025,
+      "institutions": [
+        "New York University"
+      ]
+    },
+    {
+      "name": "Palo Alto",
+      "region": "California",
+      "country": "US",
+      "lat": 37.44188,
+      "lon": -122.14302,
+      "citing_papers": 1,
+      "km_from_home": 3840,
+      "first_year": 2026,
+      "institutions": [
+        "Electric Power Research Institute"
+      ]
+    },
+    {
+      "name": "Patna",
+      "region": "Bihar",
+      "country": "IN",
+      "lat": 25.59408,
+      "lon": 85.13563,
+      "citing_papers": 1,
+      "km_from_home": 12983,
+      "first_year": 2026,
+      "institutions": [
+        "Indian Institute of Technology Patna"
+      ]
+    },
+    {
+      "name": "Phagwāra",
+      "region": "Punjab",
+      "country": "IN",
+      "lat": 31.22452,
+      "lon": 75.77387,
+      "citing_papers": 1,
+      "km_from_home": 12104,
+      "first_year": 2026,
+      "institutions": [
+        "Lovely Professional University"
+      ]
+    },
+    {
+      "name": "Porto",
+      "region": "Porto",
+      "country": "PT",
+      "lat": 41.1485,
+      "lon": -8.61097,
+      "citing_papers": 1,
+      "km_from_home": 5971,
+      "first_year": 2026,
+      "institutions": [
+        "Universidade do Porto"
+      ]
+    },
+    {
+      "name": "Pune",
+      "region": "Maharashtra",
+      "country": "IN",
+      "lat": 18.51957,
+      "lon": 73.85535,
+      "citing_papers": 1,
+      "km_from_home": 13324,
+      "first_year": 2025,
+      "institutions": [
+        "Symbiosis International (Deemed University)"
+      ]
+    },
+    {
+      "name": "Quito",
+      "region": "Pichincha",
+      "country": "EC",
+      "lat": -0.22984999418258667,
+      "lon": -78.52494812011719,
+      "citing_papers": 1,
+      "km_from_home": 4005,
+      "first_year": 2025,
+      "institutions": [
+        "Universidad UTE"
+      ]
+    },
+    {
+      "name": "Sarajevo",
+      "region": "Federation of B&H",
+      "country": "BA",
+      "lat": 43.84864,
+      "lon": 18.35644,
+      "citing_papers": 1,
+      "km_from_home": 7848,
+      "first_year": 2025,
+      "institutions": [
+        "Clinical Center University of Sarajevo",
+        "University of Sarajevo"
+      ]
+    },
+    {
+      "name": "Seongnam-si",
+      "region": "Gyeonggi-do",
+      "country": "KR",
+      "lat": 37.43861,
+      "lon": 127.13778,
+      "citing_papers": 1,
+      "km_from_home": 11445,
+      "first_year": 2026,
+      "institutions": [
+        "Software Policy and Research Institute"
+      ]
+    },
+    {
+      "name": "Sitrah",
+      "region": "Manama",
+      "country": "BH",
+      "lat": 26.14339828491211,
+      "lon": 50.614864349365234,
+      "citing_papers": 1,
+      "km_from_home": 11319,
+      "first_year": 2025,
+      "institutions": [
+        "Applied Science University"
+      ]
+    },
+    {
+      "name": "Surabaya",
+      "region": "East Java",
+      "country": "ID",
+      "lat": -7.24917,
+      "lon": 112.75083,
+      "citing_papers": 1,
+      "km_from_home": 16631,
+      "first_year": 2025,
+      "institutions": [
+        "Universitas Negeri Surabaya"
+      ]
+    },
+    {
+      "name": "Suwon",
+      "region": "Gyeonggi-do",
+      "country": "KR",
+      "lat": 37.29111,
+      "lon": 127.00889,
+      "citing_papers": 1,
+      "km_from_home": 11465,
+      "first_year": 2026,
+      "institutions": [
+        "Sungkyunkwan University"
+      ]
+    },
+    {
+      "name": "Suzhou",
+      "region": "Jiangsu",
+      "country": "CN",
+      "lat": 31.303558349609375,
+      "lon": 120.63497161865234,
+      "citing_papers": 1,
+      "km_from_home": 12284,
+      "first_year": 2026,
+      "institutions": [
+        "First Affiliated Hospital of Soochow University"
+      ]
+    },
+    {
+      "name": "Tallahassee",
+      "region": "Florida",
+      "country": "US",
+      "lat": 30.43826,
+      "lon": -84.28073,
+      "citing_papers": 1,
+      "km_from_home": 785,
+      "first_year": 2026,
+      "institutions": [
+        "Florida State University"
+      ]
+    },
+    {
+      "name": "Trnava",
+      "region": "Trnava Region",
+      "country": "SK",
+      "lat": 48.377410888671875,
+      "lon": 17.587230682373047,
+      "citing_papers": 1,
+      "km_from_home": 7542,
+      "first_year": 2026,
+      "institutions": [
+        "University of Ss. Cyril and Methodius in Trnava"
+      ]
+    },
+    {
+      "name": "Wad Madani",
+      "region": "Al Jazīrah",
+      "country": "SD",
+      "lat": 14.401180267333984,
+      "lon": 33.51988983154297,
+      "citing_papers": 1,
+      "km_from_home": 10984,
+      "first_year": 2026,
+      "institutions": [
+        "University of Gezira"
+      ]
+    },
+    {
+      "name": "Xi'an",
+      "region": "Shaanxi",
+      "country": "CN",
+      "lat": 34.25833,
+      "lon": 108.92861,
+      "citing_papers": 1,
+      "km_from_home": 12185,
+      "first_year": 2025,
+      "institutions": [
+        "Xi'an Kedagaoxin University"
+      ]
+    },
+    {
+      "name": "Xiangyang",
+      "region": "Hubei",
+      "country": "CN",
+      "lat": 32.0422,
+      "lon": 112.14479,
+      "citing_papers": 1,
+      "km_from_home": 12387,
+      "first_year": 2026,
+      "institutions": [
+        "Hubei University of Arts and Science",
+        "Xiangyang Central Hospital"
+      ]
+    },
+    {
+      "name": "Zarqa",
+      "region": "Zarqa",
+      "country": "JO",
+      "lat": 32.072750091552734,
+      "lon": 36.08795928955078,
+      "citing_papers": 1,
+      "km_from_home": 9871,
+      "first_year": 2026,
+      "institutions": [
+        "Zarqa University"
+      ]
+    }
+  ],
+  "citing": [
+    {
+      "openalex_id": "W2739757908",
+      "doi": "10.1186/s13673-017-0108-3",
+      "title": "Handpad: a virtual mouse for controlling laptops in a smart home",
+      "date": "2017-09-14",
+      "year_only": false,
+      "type": "article",
+      "venue": "Human-centric Computing and Information Sciences",
+      "cites": [
+        "mk-pad"
+      ],
+      "cities": [
+        "Beijing"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "km_from_home": 11455,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7203593660",
+      "doi": null,
+      "title": "Multi-task learning and weakly supervised semantic segmentation for classification and segmentation of pulmonary tuberculosis lesions in CT images",
+      "date": "2024-07-01",
+      "year_only": false,
+      "type": "dissertation",
+      "venue": "Universiti Putra Malaysia Institutional Repository (Universiti Putra Malaysia)",
+      "cites": [
+        "swinunecct"
+      ],
+      "cities": [
+        "Seri Kembangan"
+      ],
+      "countries": [
+        "MY"
+      ],
+      "km_from_home": 15698,
+      "self_citation": false,
+      "coauthor_citation": true
+    },
+    {
+      "openalex_id": "W4410082936",
+      "doi": "10.1177/14727978251338004",
+      "title": "Improving sentiment analysis in literary texts through bidirectional encoder representations: A BERT-based approach",
+      "date": "2025-05-05",
+      "year_only": false,
+      "type": "article",
+      "venue": "Journal of Computational Methods in Sciences and Engineering",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Xi'an"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "km_from_home": 12185,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W4410774085",
+      "doi": "10.3390/info16060443",
+      "title": "Artificial Intelligence in Ecuadorian SMEs: Drivers and Obstacles to Adoption",
+      "date": "2025-05-27",
+      "year_only": false,
+      "type": "article",
+      "venue": "Information",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Quito"
+      ],
+      "countries": [
+        "EC"
+      ],
+      "km_from_home": 4005,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7132807444",
+      "doi": null,
+      "title": "KONSEP DASAR SISTEM INFORMASI KESEHATAN",
+      "date": "2025-06-02",
+      "year_only": false,
+      "type": "book-chapter",
+      "venue": "Neliti",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [],
+      "countries": [],
+      "km_from_home": null,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7166667623",
+      "doi": "10.47065/tin.v6i3.8286",
+      "title": "Healthcare Access: A Hybrid Systematic Literature Review and Bibliometric Analisis",
+      "date": "2025-08-31",
+      "year_only": false,
+      "type": "review",
+      "venue": "TIN Terapan Informatika Nusantara",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [],
+      "countries": [],
+      "km_from_home": null,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7220209287",
+      "doi": null,
+      "title": "Digital Learning Innovation Using Glideapps Application for Orchid Diversity Education in Indonesia.",
+      "date": "2025-09-03",
+      "year_only": false,
+      "type": "article",
+      "venue": "International Journal of Multidisciplinary Research and Creative Innovation Ideas",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Badung Regency",
+        "Surabaya"
+      ],
+      "countries": [
+        "ID"
+      ],
+      "km_from_home": 16631,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W4413207479",
+      "doi": "10.5493/wjem.v15.i3.104799",
+      "title": "Anti-epileptic medication induced disturbed calcium-vitamin D metabolism: A behavioral analysis using association rule mining technique",
+      "date": "2025-09-20",
+      "year_only": false,
+      "type": "article",
+      "venue": "World Journal of Experimental Medicine",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "New Delhi",
+        "Ghaziabad",
+        "Bhopal",
+        "Bucharest",
+        "Sarajevo",
+        "Brussels"
+      ],
+      "countries": [
+        "IN",
+        "RO",
+        "BA",
+        "BE"
+      ],
+      "km_from_home": 6562,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W4415062670",
+      "doi": "10.15690/vramn18075",
+      "title": "Risks and limitations of using artificial intelligence in medicine",
+      "date": "2025-10-10",
+      "year_only": false,
+      "type": "article",
+      "venue": "Annals of the Russian academy of medical sciences",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Moscow"
+      ],
+      "countries": [
+        "RU"
+      ],
+      "km_from_home": 8196,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7117569228",
+      "doi": "10.1109/icscn67106.2025.11308425",
+      "title": "A Hybrid Framework for Roadmap Planning using Deep NLP and Hierarchical Task Clustering",
+      "date": "2025-10-15",
+      "year_only": false,
+      "type": "conference-paper",
+      "venue": "International Conference on Sustainable Communication Networks and Application (ICSCNA)",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Long Beach",
+        "New York",
+        "Erode"
+      ],
+      "countries": [
+        "US",
+        "IN"
+      ],
+      "km_from_home": 688,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7106304353",
+      "doi": "10.1007/978-981-95-1470-0_16",
+      "title": "Advancements in Dentistry",
+      "date": "2025-11-22",
+      "year_only": false,
+      "type": "book-chapter",
+      "venue": "Lecture notes in bioengineering",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "New Delhi"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 12423,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7117991476",
+      "doi": "10.1007/978-981-95-1365-9_44",
+      "title": "Integrating LLMs into e-Sanjeevani: A Conceptual Framework for AI-Augmented Telemedicine in India",
+      "date": "2025-11-25",
+      "year_only": false,
+      "type": "conference-paper",
+      "venue": "Smart innovation, systems and technologies",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Coimbatore"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 14222,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W4417090415",
+      "doi": "10.1007/s11192-025-05501-0",
+      "title": "Tracing thematic evolution in healthcare AI: evidence from patent analysis",
+      "date": "2025-12-01",
+      "year_only": false,
+      "type": "article",
+      "venue": "Scientometrics",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Wuhan"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "km_from_home": 12510,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7160439270",
+      "doi": "10.1109/dasa68193.2025.11498891",
+      "title": "Engineering Decision Making in Healthcare: A Comparative Analysis of Machine Learning Models for Medical Question Classification",
+      "date": "2025-12-01",
+      "year_only": false,
+      "type": "conference-paper",
+      "venue": "International Conference on Decision Aid Sciences and Applications (DASA)",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Buraimi",
+        "Malacca",
+        "Sitrah"
+      ],
+      "countries": [
+        "OM",
+        "MY",
+        "BH"
+      ],
+      "km_from_home": 11319,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7140139425",
+      "doi": "10.1109/icaiqsa67794.2025.11440614",
+      "title": "Disambiguation of Clinical Abbreviations in EHRs Using Fine-Tuned Biomedical BERT",
+      "date": "2025-12-19",
+      "year_only": false,
+      "type": "conference-paper",
+      "venue": "International Conference on Artificial Intelligence and Quantum Computation-Based Sensor Application (ICAIQSA)",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Pune",
+        "Mumbai"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 13224,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7164883576",
+      "doi": "10.2139/ssrn.6950949",
+      "title": "Mechanisms and Breakthrough Innovation Effects of AI-Enabled Interdisciplinary Knowledge Integration: A Comparative Study of China, the U.S., and Europe",
+      "date": "2026-01-01",
+      "year_only": true,
+      "type": "preprint",
+      "venue": "SSRN Electronic Journal",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Shanghai",
+        "Kiel"
+      ],
+      "countries": [
+        "CN",
+        "DE"
+      ],
+      "km_from_home": 6789,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7124440167",
+      "doi": "10.4018/979-8-3373-5167-4.ch002",
+      "title": "Theoretical Frameworks and Practices in Web Technologies",
+      "date": "2026-01-15",
+      "year_only": false,
+      "type": "book-chapter",
+      "venue": "IGI Global eBooks",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Jakarta"
+      ],
+      "countries": [
+        "ID"
+      ],
+      "km_from_home": 16677,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7125773478",
+      "doi": "10.3389/fonc.2026.1694347",
+      "title": "Radiomics based on habitat analysis in predicting parametrial invasion of early stage cervical cancer",
+      "date": "2026-01-27",
+      "year_only": false,
+      "type": "article",
+      "venue": "Frontiers in Oncology",
+      "cites": [
+        "swinunecct"
+      ],
+      "cities": [
+        "Seri Kembangan",
+        "Shanghai"
+      ],
+      "countries": [
+        "MY",
+        "CN"
+      ],
+      "km_from_home": 12270,
+      "self_citation": false,
+      "coauthor_citation": true
+    },
+    {
+      "openalex_id": "W7128422156",
+      "doi": "10.1108/978-1-80592-911-620261015",
+      "title": "Artificial Intelligence in Diabetes Management: A New Frontier in Precision Medicine",
+      "date": "2026-02-09",
+      "year_only": false,
+      "type": "book-chapter",
+      "venue": "Emerald Group Publishing Limited eBooks",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Dehradun",
+        "Amritsar"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 12031,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7148540207",
+      "doi": "10.1159/000551038",
+      "title": "Thematic Evolution of Digital Health Communication (2010–2025): A Global Bibliometric Analysis and Health Systems Implication",
+      "date": "2026-04-02",
+      "year_only": false,
+      "type": "article",
+      "venue": "Saudi Journal of Health Systems Research",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Dalian"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "km_from_home": 11449,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7155605753",
+      "doi": "10.34218/ijaird_04_01_006",
+      "title": "A MULTI-DIMENSIONAL REVIEW OF CLOUD SECURITY FRAMEWORKS: FROM LEGACY DEFENSE TO AI-NATIVE RESILIENCE",
+      "date": "2026-04-23",
+      "year_only": false,
+      "type": "article",
+      "venue": null,
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Chennai"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 14151,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7156014556",
+      "doi": "10.1038/s41598-026-50574-3",
+      "title": "Structural characteristics and evolutionary trajectories of knowledge recombination in the field of AI-driven drug discovery",
+      "date": "2026-04-27",
+      "year_only": false,
+      "type": "article",
+      "venue": "Scientific Reports",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Guiyang"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "km_from_home": 13055,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7160428456",
+      "doi": "10.64659/jomi/215260",
+      "title": "AI-Enabled Text Mining: A Paradigm Shift in Disease Prediction, Drug Discovery, and Clinical Research",
+      "date": "2026-04-28",
+      "year_only": false,
+      "type": "article",
+      "venue": "Journal of Medico Informatics",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Palo Alto"
+      ],
+      "countries": [
+        "US"
+      ],
+      "km_from_home": 3840,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7160081719",
+      "doi": "10.1038/s41598-026-51220-8",
+      "title": "Dual-stage 3D medical image segmentation integrating learnable prompt generation and memory attention",
+      "date": "2026-05-04",
+      "year_only": false,
+      "type": "article",
+      "venue": "Scientific Reports",
+      "cites": [
+        "swinunecct"
+      ],
+      "cities": [
+        "Wuhan",
+        "Xiangyang"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "km_from_home": 12387,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7160439397",
+      "doi": "10.1038/s41746-026-02656-9",
+      "title": "Digital Twin models to address long-term treatment toxicities in children and young adults with cancer",
+      "date": "2026-05-06",
+      "year_only": false,
+      "type": "review",
+      "venue": "npj Digital Medicine",
+      "cites": [
+        "swinunecct"
+      ],
+      "cities": [
+        "Dublin",
+        "Wad Madani"
+      ],
+      "countries": [
+        "IE",
+        "SD"
+      ],
+      "km_from_home": 5791,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7162284266",
+      "doi": "10.1007/s10462-026-11593-8",
+      "title": "Empowering healthcare 5.0 with deep learning: techniques, trends, and future directions",
+      "date": "2026-05-25",
+      "year_only": false,
+      "type": "article",
+      "venue": "Artificial Intelligence Review",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Dharwad",
+        "Linköping",
+        "Kolkata"
+      ],
+      "countries": [
+        "IN",
+        "SE"
+      ],
+      "km_from_home": 6922,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7172401737",
+      "doi": "10.1109/icdca69396.2026.11620375",
+      "title": "Applications of Natural Language Processing in Biomedicine Technology: Automated Clinical Insight Summarization from Unstructured Medical Texts",
+      "date": "2026-06-01",
+      "year_only": false,
+      "type": "conference-paper",
+      "venue": "International Conference on Data Science for Cyber-Physical Systems Resilience using Advanced Applications (ICDCA)",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Chennai",
+        "Zarqa",
+        "Phagwāra"
+      ],
+      "countries": [
+        "IN",
+        "JO"
+      ],
+      "km_from_home": 9871,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7163357252",
+      "doi": "10.1108/ijoem-05-2025-1106",
+      "title": "Navigating e-health user experience in emerging markets: government vs. private healthcare apps in India using BERTopic and thematic analysis",
+      "date": "2026-06-04",
+      "year_only": false,
+      "type": "article",
+      "venue": "International Journal of Emerging Markets",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Bhubaneswar"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 13574,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7165454008",
+      "doi": "10.1007/s10238-026-02232-1",
+      "title": "The oncogenic role, regulatory mechanism, and clinical significance of lncRNA HIF1A-AS2 in multiple human cancers",
+      "date": "2026-06-21",
+      "year_only": false,
+      "type": "review",
+      "venue": "Clinical and Experimental Medicine",
+      "cites": [
+        "swinunecct"
+      ],
+      "cities": [
+        "Wuhan"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "km_from_home": 12510,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7169592200",
+      "doi": "10.1080/19761597.2026.2701978",
+      "title": "Identifying emerging topics in university technology-based spin-offs: a resource-based structural topic model and a matrix analysis approach",
+      "date": "2026-07-17",
+      "year_only": false,
+      "type": "article",
+      "venue": "Asian Journal of Technology Innovation",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Suwon"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "km_from_home": 11465,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7172496859",
+      "doi": "10.1016/j.jer.2026.07.012",
+      "title": "Sentiment analysis and intelligent systems for online health forums: A systematic review of methods, trends, and patient behavior",
+      "date": "2026-08-01",
+      "year_only": false,
+      "type": "review",
+      "venue": "Journal of Engineering Research",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Patna",
+        "Kolkata",
+        "Durgapur"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 12983,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7225889400",
+      "doi": "10.1109/icccai69309.2026.11759114",
+      "title": "Research Gap Discovery Using SciBERT-Enhanced Graph Neural Networks on Large-Scale Scientific Literature Graphs",
+      "date": "2026-08-01",
+      "year_only": false,
+      "type": "conference-paper",
+      "venue": null,
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Coimbatore"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 14222,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7202253409",
+      "doi": "10.3389/fonc.2026.1862510",
+      "title": "Multi-plane attention guided 3D nnU-Net for MRI-based cervical cancer segmentation",
+      "date": "2026-08-12",
+      "year_only": false,
+      "type": "article",
+      "venue": "Frontiers in Oncology",
+      "cites": [
+        "swinunecct"
+      ],
+      "cities": [
+        "Bhubaneswar",
+        "Gandhinagar",
+        "Concepción"
+      ],
+      "countries": [
+        "IN",
+        "CL"
+      ],
+      "km_from_home": 8096,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7203947360",
+      "doi": "10.1057/s41599-026-08810-8",
+      "title": "A comparative analysis of student cyberloafing during and immediately after pandemic",
+      "date": "2026-08-21",
+      "year_only": false,
+      "type": "article",
+      "venue": "Humanities and Social Sciences Communications",
+      "cites": [
+        "digital-distraction"
+      ],
+      "cities": [
+        "Trnava"
+      ],
+      "countries": [
+        "SK"
+      ],
+      "km_from_home": 7542,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7204937456",
+      "doi": "10.1007/978-1-0716-5408-8_4",
+      "title": "Scaling Biomedical Text-Mining: Transformers, GenAI, and Drug Discovery",
+      "date": "2026-09-02",
+      "year_only": false,
+      "type": "book-chapter",
+      "venue": "Methods in molecular biology",
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Lisbon",
+        "Coimbra",
+        "Porto"
+      ],
+      "countries": [
+        "PT"
+      ],
+      "km_from_home": 5971,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7214314923",
+      "doi": "10.3389/fonc.2026.1936913",
+      "title": "CT-based deep learning auto-segmentation of high-risk clinical target volume in CT-guided cervical cancer brachytherapy: a single-center pragmatic study",
+      "date": "2026-09-25",
+      "year_only": false,
+      "type": "article",
+      "venue": "Frontiers in Oncology",
+      "cites": [
+        "swinunecct"
+      ],
+      "cities": [
+        "Suzhou",
+        "Shanghai"
+      ],
+      "countries": [
+        "CN"
+      ],
+      "km_from_home": 12270,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7220983258",
+      "doi": "10.1145/3843782.3844652",
+      "title": "From Regulation to Innovation: Mining High-Impact AI Patents Grounded in the EU AI Act and Korea’s AI Basic Act",
+      "date": "2026-10-08",
+      "year_only": false,
+      "type": "conference-paper",
+      "venue": null,
+      "cites": [
+        "healthcare-bert"
+      ],
+      "cities": [
+        "Seongnam-si"
+      ],
+      "countries": [
+        "KR"
+      ],
+      "km_from_home": 11445,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7225631815",
+      "doi": "10.1016/j.bspc.2026.111627",
+      "title": "Enhancing cervical cancer diagnosis through segmentation and classification of cancerous regions using a hybrid metaheuristic-optimized deep learning framework",
+      "date": "2026-11-09",
+      "year_only": false,
+      "type": "article",
+      "venue": "Biomedical Signal Processing and Control",
+      "cites": [
+        "swinunecct"
+      ],
+      "cities": [
+        "Chennai"
+      ],
+      "countries": [
+        "IN"
+      ],
+      "km_from_home": 14151,
+      "self_citation": false,
+      "coauthor_citation": false
+    },
+    {
+      "openalex_id": "W7235586003",
+      "doi": "10.48550/arxiv.2611.18983",
+      "title": "Who Shows Up, Who Benefits, and Who Wins? Expert-Novice Disparities in Team-Seeking Forums and Competition Performance on Kaggle",
+      "date": "2026-11-13",
+      "year_only": false,
+      "type": "preprint",
+      "venue": "arXiv",
+      "cites": [
+        "team-forums-expertise"
+      ],
+      "cities": [
+        "Cary",
+        "Tallahassee"
+      ],
+      "countries": [
+        "US"
+      ],
+      "km_from_home": 0,
+      "self_citation": true,
+      "coauthor_citation": true
+    },
+    {
+      "openalex_id": "W7235890137",
+      "doi": "10.67903/ijroms0590",
+      "title": "Navigating Digital Distractions: A Phenomenological Study of Students’ Lived Experiences in Technology- Rich Learning Environments",
+      "date": "2026-11-18",
+      "year_only": false,
+      "type": "article",
+      "venue": "International Journal of Research on Multidisciplinary Studies",
+      "cites": [
+        "digital-distraction"
+      ],
+      "cities": [
+        "Maramag"
+      ],
+      "countries": [
+        "PH"
+      ],
+      "km_from_home": 14558,
+      "self_citation": false,
+      "coauthor_citation": false
+    }
+  ]
+}

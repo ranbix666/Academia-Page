@@ -1,8 +1,41 @@
-# Search discovery and model-training crawling are independent settings.
+# Search/user-requested retrieval and model training are independent settings.
+# Search and retrieval agents: allowed. Training crawlers: disallowed (content/site.json allow_training).
+# Note: robots.txt is only honoured at the host root; a copy under a project path is informational.
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
 Disallow: /
 
 User-agent: *

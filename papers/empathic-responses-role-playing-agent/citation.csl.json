@@ -1,0 +1,43 @@
+[
+  {
+    "id": "empathic-responses-role-playing-agent",
+    "type": "report",
+    "title": "Modeling the Dynamic Interplay of Students' Empathic Responses and Problem Solving During Interaction with a Role-Playing AI Agent",
+    "author": [
+      {
+        "given": "Hui",
+        "family": "Shi"
+      },
+      {
+        "given": "Yun",
+        "family": "Lu"
+      },
+      {
+        "given": "Peiyu",
+        "family": "Wang"
+      },
+      {
+        "given": "Xinyue",
+        "family": "Zhao"
+      },
+      {
+        "given": "Ran",
+        "family": "Bi"
+      },
+      {
+        "given": "Heng",
+        "family": "Luo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "URL": "https://arxiv.org/abs/2612.16227",
+    "note": "Preprint (arXiv); not peer reviewed"
+  }
+]
